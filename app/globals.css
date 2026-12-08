@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --background: #e7dcc6;
+  --foreground: #1c1612;
+  --card: #fbf6ec;
+  --primary: #17352c;
+  --primary-foreground: #f6efe2;
+  --border: #ddcfb6;
+  --input: #ddcfb6;
+  --ring: #8d6a2f;
+  --muted: #6d6256;
+  --red: #9d2b2b;
+  --flag: #8a4e16;
+  --flag-bg: #f6e6cc;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-muted: var(--muted);
+  --font-sans: var(--font-source);
+  --font-serif: var(--font-fraunces);
+}
+
+body {
+  background:
+    radial-gradient(900px 420px at 0% -10%, rgba(157, 43, 43, 0.08), transparent 55%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-source), "Source Sans 3", sans-serif;
+}
+
+::selection {
+  background: #e7c7a1;
+}
