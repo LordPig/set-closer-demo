@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { createPortal } from "react-dom";
+import { CollectionSummary } from "@/components/collection-summary";
 import { GrokAsk } from "@/components/grok-ask";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -22,6 +23,7 @@ import {
   type SetDraft,
 } from "@/lib/collections";
 import { formatGradeNumber, formatMoney } from "@/lib/format";
+import { cardsInPull, cheapestAsk, searchFields } from "@/lib/inventory";
 import { cheapestSummary, sortByTotal, totalOf } from "@/lib/pricing";
 import { auctionLinks, ebayHref } from "@/lib/sources/links";
 import { QUALIFIER_LABELS, type LiveListing, type PopReport, type SearchPayload, type SourceStatus } from "@/lib/types";
@@ -135,12 +137,14 @@ function CardForm({
   onChange,
   onSave,
   onCancel,
+  showSet = false,
 }: {
   draft: CardDraft;
   error: string | null;
   onChange: (draft: CardDraft) => void;
   onSave: () => void;
   onCancel: () => void;
+  showSet?: boolean;
 }) {
   return (
     <form
@@ -151,6 +155,16 @@ function CardForm({
       }}
     >
       <div className="grid gap-3 sm:grid-cols-2">
+        {showSet ? (
+          <>
+            <Field label="Year">
+              <Input value={draft.year} inputMode="numeric" onChange={(event) => onChange({ ...draft, year: event.target.value })} />
+            </Field>
+            <Field label="Set">
+              <Input value={draft.brand} placeholder="Goudey" onChange={(event) => onChange({ ...draft, brand: event.target.value })} />
+            </Field>
+          </>
+        ) : null}
         <Field label="Card number">
           <Input value={draft.number} inputMode="numeric" onChange={(event) => onChange({ ...draft, number: event.target.value })} />
         </Field>
@@ -322,24 +336,11 @@ function SetBoard({
       setLoading(false);
       return;
     }
-    const requested = cards.slice(0, 40).map((card) => {
+    const requested = cardsInPull(cards).map((card) => {
       const minGrade = Number(grades[card.id] ?? card.minGrade);
       const rawCap = (caps[card.id] ?? (card.maxPrice == null ? "" : String(card.maxPrice))).trim();
       const maxPrice = rawCap === "" ? null : Number(rawCap);
-      return {
-        id: card.id,
-        minGrade,
-        maxPrice,
-        number: card.number,
-        player: card.player,
-        lastName: card.lastName,
-        names: card.names,
-        mustInclude: card.mustInclude,
-        mustExclude: card.mustExclude,
-        year: profile.year,
-        brand: profile.brand,
-        checklistMax: profile.checklistMax,
-      };
+      return searchFields(card, profile, minGrade, maxPrice);
     });
     if (requested.some((item) => !Number.isFinite(item.minGrade) || item.minGrade < 1 || item.minGrade > 10)) {
       setError("Minimum grade has to be a number from 1 to 10.");
@@ -479,13 +480,14 @@ function SetBoard({
             Add card
           </Button>
           {cards.length > 40 ? (
-            <p className="text-sm text-muted">A pull includes the first 40 cards.</p>
+            <p className="text-sm text-muted">A pull searches up to 40 cards, the ones you still need first.</p>
           ) : null}
         </div>
         {cardForm ? (
           <CardForm
             draft={cardForm.draft}
             error={cardError}
+            showSet={collection.id === "wishlist"}
             onChange={(draft) => setCardForm({ ...cardForm, draft })}
             onCancel={() => {
               setCardForm(null);
@@ -497,10 +499,20 @@ function SetBoard({
                 setCardError(built);
                 return;
               }
+              if (collection.id === "wishlist") {
+                const year = Number(cardForm.draft.year);
+                const brand = cardForm.draft.brand.trim();
+                if (!brand || !Number.isInteger(year) || year < 1860 || year > 2100) {
+                  setCardError("A wishlist card needs its own year and set.");
+                  return;
+                }
+                built.setYear = year;
+                built.setBrand = brand;
+              }
               const exists = cards.some((card) => card.id === built.id);
               onChange({
                 ...collection,
-                cards: exists ? cards.map((card) => (card.id === built.id ? { ...card, ...built, pop: card.pop, cardfactsUrl: card.cardfactsUrl, note: card.note, mustInclude: card.mustInclude, mustExclude: card.mustExclude } : card)) : [...cards, built],
+                cards: exists ? cards.map((card) => (card.id === built.id ? { ...card, ...built, pop: card.pop, cardfactsUrl: card.cardfactsUrl, note: card.note, mustInclude: card.mustInclude, mustExclude: card.mustExclude, owned: card.owned, myValue: card.myValue, team: card.team, disputed: card.disputed, suffix: card.suffix, setYear: card.setYear, setBrand: card.setBrand } : card)) : [...cards, built],
               });
               setCardForm(null);
               setCardError(null);
@@ -508,8 +520,15 @@ function SetBoard({
           />
         ) : null}
 
+        <CollectionSummary
+          cards={cards}
+          liveAsks={Object.fromEntries(cardsInPull(cards).map((card) => [card.id, cheapestAsk(resultsById.get(card.id)?.listings ?? [])]))}
+          setId={collection.id}
+          onChange={(nextCards) => onChange({ ...collection, cards: nextCards })}
+        />
+
         <div className="mt-6 grid gap-5">
-          {cards.map((card) => {
+          {cardsInPull(cards).map((card) => {
             const row = resultsById.get(card.id);
             const listings = row?.listings ?? [];
             const matches = sortByTotal(listings.filter((listing) => !listing.qualifier.flagged));
@@ -518,8 +537,9 @@ function SetBoard({
             const rawCap = (caps[card.id] ?? (card.maxPrice == null ? "" : String(card.maxPrice))).trim();
             const maxPrice = rawCap === "" ? null : Number(rawCap);
             const watchCard = toWatchCard({ ...card, minGrade: Number.isFinite(minGrade) ? minGrade : card.minGrade, maxPrice: Number.isFinite(maxPrice) ? maxPrice : card.maxPrice });
-            const ebayLink = ebayHref(watchCard, profile);
-            const links = auctionLinks(watchCard, profile);
+            const cardProfile = { ...profile, year: card.setYear ?? profile.year, brand: card.setBrand ?? profile.brand, name: card.setBrand ? `${card.setYear} ${card.setBrand}` : profile.name };
+            const ebayLink = ebayHref(watchCard, cardProfile);
+            const links = auctionLinks(watchCard, cardProfile);
             const summary = cheapestSummary(
               listings,
               Number.isFinite(minGrade) ? minGrade : card.minGrade,
@@ -529,8 +549,8 @@ function SetBoard({
               id: card.id,
               player: card.player,
               number: card.number,
-              year: profile.year,
-              brand: profile.brand,
+              year: card.setYear ?? profile.year,
+              brand: card.setBrand ?? profile.brand,
             };
             const shown = [...matches, ...flagged];
 
@@ -703,6 +723,19 @@ function SetBoard({
 }
 
 const emptySetDraft: SetDraft = { name: "", year: "", brand: "Topps", checklistMax: "500", tagline: "" };
+const WISHLIST_KEY = "set-closer-wishlist";
+
+function emptyWishlist(): SavedCollection {
+  return {
+    id: "wishlist",
+    name: "Wishlist",
+    year: 1900,
+    brand: "Card",
+    checklistMax: 5000,
+    tagline: "Each card uses its own year and set when a listing title is matched.",
+    cards: [],
+  };
+}
 
 export function Tracker({
   samples,
@@ -712,6 +745,7 @@ export function Tracker({
   initialSources: SourceStatus[];
 }) {
   const [collections, setCollections] = useState(samples);
+  const [wishlist, setWishlist] = useState<SavedCollection>(emptyWishlist);
   const [stored, setStored] = useState(false);
   const [active, setActive] = useState("collections");
   const [opened, setOpened] = useState<string[]>([]);
@@ -722,7 +756,7 @@ export function Tracker({
   const [cardForm, setCardForm] = useState<{ collectionId: string; id: string; draft: CardDraft } | null>(null);
   const [cardError, setCardError] = useState<string | null>(null);
   const [confirmDelete, setConfirmDelete] = useState<string | null>(null);
-  const current = collections.find((collection) => collection.id === active);
+  const current = active === "wishlist" ? wishlist : collections.find((collection) => collection.id === active);
 
   useEffect(() => {
     const raw = localStorage.getItem(COLLECTIONS_KEY);
@@ -734,13 +768,20 @@ export function Tracker({
         setCollections(parsed);
       }
     }
+    const wishRaw = localStorage.getItem(WISHLIST_KEY);
+    if (wishRaw !== null) {
+      const parsed = parseCollections(wishRaw);
+      const saved = parsed?.[0];
+      if (saved && saved.id === "wishlist") setWishlist(saved);
+    }
     setStored(true);
   }, []);
 
   useEffect(() => {
     if (!stored) return;
     localStorage.setItem(COLLECTIONS_KEY, JSON.stringify(collections));
-  }, [collections, stored]);
+    localStorage.setItem(WISHLIST_KEY, JSON.stringify([wishlist]));
+  }, [collections, wishlist, stored]);
 
   function updateCollection(next: SavedCollection) {
     setCollections((currentSets) => currentSets.map((collection) => (collection.id === next.id ? next : collection)));
@@ -797,6 +838,19 @@ export function Tracker({
               {collection.name}
             </button>
           ))}
+          <button
+            type="button"
+            role="tab"
+            id="tab-wishlist"
+            aria-selected={active === "wishlist"}
+            aria-controls="panel-wishlist"
+            className={`rounded-t-md px-4 py-2 text-sm font-medium ${
+              active === "wishlist" ? "bg-background text-foreground" : "text-[#f6efe2]/80 hover:bg-[#21483c]"
+            }`}
+            onClick={() => openSet("wishlist")}
+          >
+            Wishlist
+          </button>
         </div>
       </header>
 
@@ -988,7 +1042,7 @@ export function Tracker({
                             cards: exists
                               ? collection.cards.map((card) =>
                                   card.id === built.id
-                                    ? { ...card, ...built, pop: card.pop, cardfactsUrl: card.cardfactsUrl, note: card.note, mustInclude: card.mustInclude, mustExclude: card.mustExclude }
+                                    ? { ...card, ...built, pop: card.pop, cardfactsUrl: card.cardfactsUrl, note: card.note, mustInclude: card.mustInclude, mustExclude: card.mustExclude, owned: card.owned, myValue: card.myValue, team: card.team, disputed: card.disputed, suffix: card.suffix, setYear: card.setYear, setBrand: card.setBrand }
                                     : card,
                                 )
                               : [...collection.cards, built],
@@ -1042,6 +1096,18 @@ export function Tracker({
           </div>
         ) : null,
       )}
+      {opened.includes("wishlist") ? (
+        <div id="panel-wishlist" role="tabpanel" aria-labelledby="tab-wishlist" hidden={active !== "wishlist"}>
+          <SetBoard
+            collection={wishlist}
+            initialSources={initialSources}
+            toolbar={toolbar}
+            showToolbar={active === "wishlist"}
+            onPulled={(when) => setPulledAt((currentTimes) => ({ ...currentTimes, wishlist: when }))}
+            onChange={setWishlist}
+          />
+        </div>
+      ) : null}
     </div>
   );
 }

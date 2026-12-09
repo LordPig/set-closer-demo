@@ -14,6 +14,16 @@ export type SavedCard = {
   note: string | null;
   pop: PopReport | null;
   cardfactsUrl: string | null;
+  /** True when this card is in the inventory. Unowned cards are the want list. */
+  owned: boolean;
+  /** A number the collector typed. Not a sold price and not an eBay ask. */
+  myValue: number | null;
+  team: string | null;
+  disputed: boolean;
+  suffix: string | null;
+  /** Wishlist cards carry their own set. Null on a set checklist. */
+  setYear: number | null;
+  setBrand: string | null;
 };
 
 export type SavedCollection = {
@@ -85,10 +95,25 @@ export function parseCard(value: unknown, checklistMax: number): SavedCard | nul
   const mustInclude = phrases(record.mustInclude);
   const mustExclude = phrases(record.mustExclude);
   if (!mustInclude || !mustExclude) return null;
-  const note = record.note == null ? null : text(record.note, 200);
+  const note = record.note == null ? null : text(record.note, 240);
   if (record.note != null && !note) return null;
   const cardfactsUrl = record.cardfactsUrl == null ? null : text(record.cardfactsUrl, 300);
   if (record.cardfactsUrl != null && !cardfactsUrl) return null;
+  const team = record.team == null ? null : text(record.team, 80);
+  if (record.team != null && !team) return null;
+  let myValue: number | null = null;
+  if (record.myValue != null) {
+    myValue = finite(record.myValue);
+    if (myValue == null || myValue < 0) return null;
+  }
+  let setYear: number | null = null;
+  if (record.setYear != null) {
+    setYear = finite(record.setYear);
+    if (setYear == null || !Number.isInteger(setYear) || setYear < 1860 || setYear > 2100) return null;
+  }
+  const setBrand = record.setBrand == null ? null : text(record.setBrand, 40);
+  if (record.setBrand != null && !setBrand) return null;
+  const suffix = record.suffix == null ? null : text(record.suffix, 4);
   let pop: PopReport | null = null;
   if (record.pop != null) {
     if (typeof record.pop !== "object") return null;
@@ -112,6 +137,13 @@ export function parseCard(value: unknown, checklistMax: number): SavedCard | nul
     note,
     pop,
     cardfactsUrl,
+    owned: record.owned === true,
+    myValue,
+    team,
+    disputed: record.disputed === true,
+    suffix,
+    setYear,
+    setBrand,
   };
 }
 
@@ -127,7 +159,7 @@ export function parseCollection(value: unknown): SavedCollection | null {
   if (!id || !ID_PATTERN.test(id) || !name || !brand) return null;
   if (year == null || !Number.isInteger(year) || year < 1860 || year > 2100) return null;
   if (checklistMax == null || !Number.isInteger(checklistMax) || checklistMax < 1 || checklistMax > 5000) return null;
-  if (!Array.isArray(record.cards) || record.cards.length > 80) return null;
+  if (!Array.isArray(record.cards) || record.cards.length > 500) return null;
   const cards: SavedCard[] = [];
   for (const item of record.cards) {
     const card = parseCard(item, checklistMax);
@@ -176,6 +208,8 @@ export type CardDraft = {
   names: string;
   minGrade: string;
   maxPrice: string;
+  year: string;
+  brand: string;
 };
 
 export function draftFromCollection(collection: SavedCollection): SetDraft {
@@ -211,7 +245,7 @@ export function buildCollection(draft: SetDraft, id: string, cards: SavedCard[])
 }
 
 export function emptyCardDraft(): CardDraft {
-  return { number: "", player: "", lastName: "", names: "", minGrade: "5", maxPrice: "" };
+  return { number: "", player: "", lastName: "", names: "", minGrade: "5", maxPrice: "", year: "", brand: "" };
 }
 
 export function draftFromCard(card: SavedCard): CardDraft {
@@ -222,6 +256,8 @@ export function draftFromCard(card: SavedCard): CardDraft {
     names: card.names.join(", "),
     minGrade: String(card.minGrade),
     maxPrice: card.maxPrice == null ? "" : String(card.maxPrice),
+    year: card.setYear == null ? "" : String(card.setYear),
+    brand: card.setBrand ?? "",
   };
 }
 

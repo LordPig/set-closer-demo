@@ -1,0 +1,3158 @@
+[
+  {
+    "id": "1933-1-benny-bengough",
+    "number": 1,
+    "suffix": null,
+    "player": "Benny Bengough",
+    "lastName": "bengough",
+    "names": [
+      "benny"
+    ],
+    "team": "St. Louis Browns",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-2-dazzy-vance",
+    "number": 2,
+    "suffix": null,
+    "player": "Dazzy Vance",
+    "lastName": "vance",
+    "names": [
+      "dazzy"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-3-hughie-critz",
+    "number": 3,
+    "suffix": null,
+    "player": "Hughie Critz",
+    "lastName": "critz",
+    "names": [
+      "hughie"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-4-heinie-schuble",
+    "number": 4,
+    "suffix": null,
+    "player": "Heinie Schuble",
+    "lastName": "schuble",
+    "names": [
+      "heinie"
+    ],
+    "team": "Detroit Tigers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-5-babe-herman",
+    "number": 5,
+    "suffix": null,
+    "player": "Babe Herman",
+    "lastName": "herman",
+    "names": [
+      "babe"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-6a-jimmy-dykes",
+    "number": 6,
+    "suffix": "a",
+    "player": "Jimmy Dykes",
+    "lastName": "dykes",
+    "names": [
+      "jimmy"
+    ],
+    "team": "Chicago White Sox",
+    "note": "Back gives his age as 26.",
+    "disputed": false
+  },
+  {
+    "id": "1933-6b-jimmy-dykes",
+    "number": 6,
+    "suffix": "b",
+    "player": "Jimmy Dykes",
+    "lastName": "dykes",
+    "names": [
+      "jimmy"
+    ],
+    "team": "Chicago White Sox",
+    "note": "Back gives his age as 36.",
+    "disputed": false
+  },
+  {
+    "id": "1933-7-ted-lyons",
+    "number": 7,
+    "suffix": null,
+    "player": "Ted Lyons",
+    "lastName": "lyons",
+    "names": [
+      "ted"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-8-roy-johnson",
+    "number": 8,
+    "suffix": null,
+    "player": "Roy Johnson",
+    "lastName": "johnson",
+    "names": [
+      "roy"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-9-dave-harris",
+    "number": 9,
+    "suffix": null,
+    "player": "Dave Harris",
+    "lastName": "harris",
+    "names": [
+      "dave"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-10-glenn-myatt",
+    "number": 10,
+    "suffix": null,
+    "player": "Glenn Myatt",
+    "lastName": "myatt",
+    "names": [
+      "glenn"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-11-billy-rogell",
+    "number": 11,
+    "suffix": null,
+    "player": "Billy Rogell",
+    "lastName": "rogell",
+    "names": [
+      "billy"
+    ],
+    "team": "Detroit Tigers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-12-george-pipgras",
+    "number": 12,
+    "suffix": null,
+    "player": "George Pipgras",
+    "lastName": "pipgras",
+    "names": [
+      "george"
+    ],
+    "team": "New York Yankees",
+    "note": "Baseball Cardpedia spells the last name Pipgrass. T206Cards and Baseball Almanac list George Pipgras.",
+    "disputed": false
+  },
+  {
+    "id": "1933-13-lafayette-thompson",
+    "number": 13,
+    "suffix": null,
+    "player": "Lafayette Thompson",
+    "lastName": "thompson",
+    "names": [
+      "lafayette"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-14-henry-johnson",
+    "number": 14,
+    "suffix": null,
+    "player": "Henry Johnson",
+    "lastName": "johnson",
+    "names": [
+      "henry"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-15-vic-sorrell",
+    "number": 15,
+    "suffix": null,
+    "player": "Vic Sorrell",
+    "lastName": "sorrell",
+    "names": [
+      "vic"
+    ],
+    "team": "Detroit Tigers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-16-george-blaeholder",
+    "number": 16,
+    "suffix": null,
+    "player": "George Blaeholder",
+    "lastName": "blaeholder",
+    "names": [
+      "george"
+    ],
+    "team": "St. Louis Browns",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-17-watty-clark",
+    "number": 17,
+    "suffix": null,
+    "player": "Watty Clark",
+    "lastName": "clark",
+    "names": [
+      "watty"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-18-muddy-ruel",
+    "number": 18,
+    "suffix": null,
+    "player": "Muddy Ruel",
+    "lastName": "ruel",
+    "names": [
+      "muddy"
+    ],
+    "team": "St. Louis Browns",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-19-bill-dickey",
+    "number": 19,
+    "suffix": null,
+    "player": "Bill Dickey",
+    "lastName": "dickey",
+    "names": [
+      "bill"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-20-bill-terry",
+    "number": 20,
+    "suffix": null,
+    "player": "Bill Terry",
+    "lastName": "terry",
+    "names": [
+      "bill"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-21-phil-collins",
+    "number": 21,
+    "suffix": null,
+    "player": "Phil Collins",
+    "lastName": "collins",
+    "names": [
+      "phil"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-22-pie-traynor",
+    "number": 22,
+    "suffix": null,
+    "player": "Pie Traynor",
+    "lastName": "traynor",
+    "names": [
+      "pie"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-23-kiki-cuyler",
+    "number": 23,
+    "suffix": null,
+    "player": "Kiki Cuyler",
+    "lastName": "cuyler",
+    "names": [
+      "kiki"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-24-horace-ford",
+    "number": 24,
+    "suffix": null,
+    "player": "Horace Ford",
+    "lastName": "ford",
+    "names": [
+      "horace"
+    ],
+    "team": "Boston Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-25-paul-waner",
+    "number": 25,
+    "suffix": null,
+    "player": "Paul Waner",
+    "lastName": "waner",
+    "names": [
+      "paul"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-26-chalmer-cissell",
+    "number": 26,
+    "suffix": null,
+    "player": "Chalmer Cissell",
+    "lastName": "cissell",
+    "names": [
+      "chalmer",
+      "bill"
+    ],
+    "team": "Cleveland Indians",
+    "note": "Also listed as Bill Cissell.",
+    "disputed": false
+  },
+  {
+    "id": "1933-27-george-connally",
+    "number": 27,
+    "suffix": null,
+    "player": "George Connally",
+    "lastName": "connally",
+    "names": [
+      "george",
+      "sarge"
+    ],
+    "team": "Cleveland Indians",
+    "note": "Also listed as Sarge Connally.",
+    "disputed": false
+  },
+  {
+    "id": "1933-28-dick-bartell",
+    "number": 28,
+    "suffix": null,
+    "player": "Dick Bartell",
+    "lastName": "bartell",
+    "names": [
+      "dick"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-29-jimmie-foxx",
+    "number": 29,
+    "suffix": null,
+    "player": "Jimmie Foxx",
+    "lastName": "foxx",
+    "names": [
+      "jimmie"
+    ],
+    "team": "Philadelphia Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-30-shanty-hogan",
+    "number": 30,
+    "suffix": null,
+    "player": "Shanty Hogan",
+    "lastName": "hogan",
+    "names": [
+      "shanty"
+    ],
+    "team": "Boston Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-31-tony-lazzeri",
+    "number": 31,
+    "suffix": null,
+    "player": "Tony Lazzeri",
+    "lastName": "lazzeri",
+    "names": [
+      "tony"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-32-bud-clancy",
+    "number": 32,
+    "suffix": null,
+    "player": "Bud Clancy",
+    "lastName": "clancy",
+    "names": [
+      "bud"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-33-red-kress",
+    "number": 33,
+    "suffix": null,
+    "player": "Red Kress",
+    "lastName": "kress",
+    "names": [
+      "red"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-34-bob-o-farrell",
+    "number": 34,
+    "suffix": null,
+    "player": "Bob O'Farrell",
+    "lastName": "farrell",
+    "names": [
+      "bob"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-35-al-simmons",
+    "number": 35,
+    "suffix": null,
+    "player": "Al Simmons",
+    "lastName": "simmons",
+    "names": [
+      "al"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-36-tommy-thevenow",
+    "number": 36,
+    "suffix": null,
+    "player": "Tommy Thevenow",
+    "lastName": "thevenow",
+    "names": [
+      "tommy"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-37-jimmie-wilson",
+    "number": 37,
+    "suffix": null,
+    "player": "Jimmie Wilson",
+    "lastName": "wilson",
+    "names": [
+      "jimmie"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-38-fred-brickell",
+    "number": 38,
+    "suffix": null,
+    "player": "Fred Brickell",
+    "lastName": "brickell",
+    "names": [
+      "fred"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-39-mark-koenig",
+    "number": 39,
+    "suffix": null,
+    "player": "Mark Koenig",
+    "lastName": "koenig",
+    "names": [
+      "mark"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-40-taylor-douthit",
+    "number": 40,
+    "suffix": null,
+    "player": "Taylor Douthit",
+    "lastName": "douthit",
+    "names": [
+      "taylor"
+    ],
+    "team": "Cincinnati Reds",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-41-gus-mancuso",
+    "number": 41,
+    "suffix": null,
+    "player": "Gus Mancuso",
+    "lastName": "mancuso",
+    "names": [
+      "gus"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-42-eddie-collins",
+    "number": 42,
+    "suffix": null,
+    "player": "Eddie Collins",
+    "lastName": "collins",
+    "names": [
+      "eddie"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-43-lew-fonseca",
+    "number": 43,
+    "suffix": null,
+    "player": "Lew Fonseca",
+    "lastName": "fonseca",
+    "names": [
+      "lew"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-44-jim-bottomley",
+    "number": 44,
+    "suffix": null,
+    "player": "Jim Bottomley",
+    "lastName": "bottomley",
+    "names": [
+      "jim"
+    ],
+    "team": "Cincinnati Reds",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-45-larry-benton",
+    "number": 45,
+    "suffix": null,
+    "player": "Larry Benton",
+    "lastName": "benton",
+    "names": [
+      "larry"
+    ],
+    "team": "Cincinnati Reds",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-46-ethan-allen",
+    "number": 46,
+    "suffix": null,
+    "player": "Ethan Allen",
+    "lastName": "allen",
+    "names": [
+      "ethan"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-47-heinie-manush",
+    "number": 47,
+    "suffix": null,
+    "player": "Heinie Manush",
+    "lastName": "manush",
+    "names": [
+      "heinie"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-48-marty-mcmanus",
+    "number": 48,
+    "suffix": null,
+    "player": "Marty McManus",
+    "lastName": "mcmanus",
+    "names": [
+      "marty"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-49-frankie-frisch",
+    "number": 49,
+    "suffix": null,
+    "player": "Frankie Frisch",
+    "lastName": "frisch",
+    "names": [
+      "frankie",
+      "frank"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": "Also listed as Frank Frisch.",
+    "disputed": false
+  },
+  {
+    "id": "1933-50-ed-brandt",
+    "number": 50,
+    "suffix": null,
+    "player": "Ed Brandt",
+    "lastName": "brandt",
+    "names": [
+      "ed"
+    ],
+    "team": "Boston Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-51-charlie-grimm",
+    "number": 51,
+    "suffix": null,
+    "player": "Charlie Grimm",
+    "lastName": "grimm",
+    "names": [
+      "charlie"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-52-andy-cohen",
+    "number": 52,
+    "suffix": null,
+    "player": "Andy Cohen",
+    "lastName": "cohen",
+    "names": [
+      "andy"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-53-babe-ruth",
+    "number": 53,
+    "suffix": null,
+    "player": "Babe Ruth",
+    "lastName": "ruth",
+    "names": [
+      "babe"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-54-ray-kremer",
+    "number": 54,
+    "suffix": null,
+    "player": "Ray Kremer",
+    "lastName": "kremer",
+    "names": [
+      "ray"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-55-pat-malone",
+    "number": 55,
+    "suffix": null,
+    "player": "Pat Malone",
+    "lastName": "malone",
+    "names": [
+      "pat"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-56-red-ruffing",
+    "number": 56,
+    "suffix": null,
+    "player": "Red Ruffing",
+    "lastName": "ruffing",
+    "names": [
+      "red"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-57-earl-clark",
+    "number": 57,
+    "suffix": null,
+    "player": "Earl Clark",
+    "lastName": "clark",
+    "names": [
+      "earl"
+    ],
+    "team": "Albany Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-58-lefty-o-doul",
+    "number": 58,
+    "suffix": null,
+    "player": "Lefty O'Doul",
+    "lastName": "doul",
+    "names": [
+      "lefty"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-59-bing-miller",
+    "number": 59,
+    "suffix": null,
+    "player": "Bing Miller",
+    "lastName": "miller",
+    "names": [
+      "bing"
+    ],
+    "team": "Philadelphia Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-60-waite-hoyt",
+    "number": 60,
+    "suffix": null,
+    "player": "Waite Hoyt",
+    "lastName": "hoyt",
+    "names": [
+      "waite"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-61-max-bishop",
+    "number": 61,
+    "suffix": null,
+    "player": "Max Bishop",
+    "lastName": "bishop",
+    "names": [
+      "max"
+    ],
+    "team": "Philadelphia Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-62-pepper-martin",
+    "number": 62,
+    "suffix": null,
+    "player": "Pepper Martin",
+    "lastName": "martin",
+    "names": [
+      "pepper"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-63-joe-cronin",
+    "number": 63,
+    "suffix": null,
+    "player": "Joe Cronin",
+    "lastName": "cronin",
+    "names": [
+      "joe"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-64-burleigh-grimes",
+    "number": 64,
+    "suffix": null,
+    "player": "Burleigh Grimes",
+    "lastName": "grimes",
+    "names": [
+      "burleigh"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-65-milton-gaston",
+    "number": 65,
+    "suffix": null,
+    "player": "Milton Gaston",
+    "lastName": "gaston",
+    "names": [
+      "milton",
+      "milt"
+    ],
+    "team": "Chicago White Sox",
+    "note": "Also listed as Milt Gaston.",
+    "disputed": false
+  },
+  {
+    "id": "1933-66-george-grantham",
+    "number": 66,
+    "suffix": null,
+    "player": "George Grantham",
+    "lastName": "grantham",
+    "names": [
+      "george"
+    ],
+    "team": "Cincinnati Reds",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-67-guy-bush",
+    "number": 67,
+    "suffix": null,
+    "player": "Guy Bush",
+    "lastName": "bush",
+    "names": [
+      "guy"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-68-hod-lisenbee",
+    "number": 68,
+    "suffix": null,
+    "player": "Hod Lisenbee",
+    "lastName": "lisenbee",
+    "names": [
+      "hod"
+    ],
+    "team": "Buffalo Bisons",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-69-randy-moore",
+    "number": 69,
+    "suffix": null,
+    "player": "Randy Moore",
+    "lastName": "moore",
+    "names": [
+      "randy"
+    ],
+    "team": "Boston Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-70-pete-scott",
+    "number": 70,
+    "suffix": null,
+    "player": "Pete Scott",
+    "lastName": "scott",
+    "names": [
+      "pete"
+    ],
+    "team": "Oakland Oaks",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-71-bobby-burke",
+    "number": 71,
+    "suffix": null,
+    "player": "Bobby Burke",
+    "lastName": "burke",
+    "names": [
+      "bobby"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-72-owen-carroll",
+    "number": 72,
+    "suffix": null,
+    "player": "Owen Carroll",
+    "lastName": "carroll",
+    "names": [
+      "owen",
+      "ownie"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": "Also listed as Ownie Carroll.",
+    "disputed": false
+  },
+  {
+    "id": "1933-73-jesse-haines",
+    "number": 73,
+    "suffix": null,
+    "player": "Jesse Haines",
+    "lastName": "haines",
+    "names": [
+      "jesse"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-74-eppa-rixey",
+    "number": 74,
+    "suffix": null,
+    "player": "Eppa Rixey",
+    "lastName": "rixey",
+    "names": [
+      "eppa"
+    ],
+    "team": "Cincinnati Reds",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-75-willie-kamm",
+    "number": 75,
+    "suffix": null,
+    "player": "Willie Kamm",
+    "lastName": "kamm",
+    "names": [
+      "willie"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-76-mickey-cochrane",
+    "number": 76,
+    "suffix": null,
+    "player": "Mickey Cochrane",
+    "lastName": "cochrane",
+    "names": [
+      "mickey"
+    ],
+    "team": "Philadelphia Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-77-adam-comorosky",
+    "number": 77,
+    "suffix": null,
+    "player": "Adam Comorosky",
+    "lastName": "comorosky",
+    "names": [
+      "adam"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-78-jack-quinn",
+    "number": 78,
+    "suffix": null,
+    "player": "Jack Quinn",
+    "lastName": "quinn",
+    "names": [
+      "jack"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-79-red-faber",
+    "number": 79,
+    "suffix": null,
+    "player": "Red Faber",
+    "lastName": "faber",
+    "names": [
+      "red"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-80-clyde-manion",
+    "number": 80,
+    "suffix": null,
+    "player": "Clyde Manion",
+    "lastName": "manion",
+    "names": [
+      "clyde"
+    ],
+    "team": "Cincinnati Reds",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-81-sam-jones",
+    "number": 81,
+    "suffix": null,
+    "player": "Sam Jones",
+    "lastName": "jones",
+    "names": [
+      "sam"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-82-dib-williams",
+    "number": 82,
+    "suffix": null,
+    "player": "Dib Williams",
+    "lastName": "williams",
+    "names": [
+      "dib"
+    ],
+    "team": "Philadelphia Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-83-pete-jablonowski",
+    "number": 83,
+    "suffix": null,
+    "player": "Pete Jablonowski",
+    "lastName": "jablonowski",
+    "names": [
+      "pete"
+    ],
+    "team": "New York Yankees",
+    "note": "Baseball Almanac lists Ray Jablonski. T206Cards lists Pete Jablonowski (Pete Appleton) and Baseball Cardpedia lists Pete Jablonski. Also listed as Pete Appleton.",
+    "disputed": true
+  },
+  {
+    "id": "1933-84-glenn-spencer",
+    "number": 84,
+    "suffix": null,
+    "player": "Glenn Spencer",
+    "lastName": "spencer",
+    "names": [
+      "glenn"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-85-heinie-sand",
+    "number": 85,
+    "suffix": null,
+    "player": "Heinie Sand",
+    "lastName": "sand",
+    "names": [
+      "heinie"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-86-phil-todt",
+    "number": 86,
+    "suffix": null,
+    "player": "Phil Todt",
+    "lastName": "todt",
+    "names": [
+      "phil"
+    ],
+    "team": "St. Paul Saints",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-87-frank-o-rourke",
+    "number": 87,
+    "suffix": null,
+    "player": "Frank O'Rourke",
+    "lastName": "rourke",
+    "names": [
+      "frank"
+    ],
+    "team": "Milwaukee Brewers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-88-russell-rollings",
+    "number": 88,
+    "suffix": null,
+    "player": "Russell Rollings",
+    "lastName": "rollings",
+    "names": [
+      "russell",
+      "red"
+    ],
+    "team": "Atlanta Crackers",
+    "note": "Also listed as Red Rollings.",
+    "disputed": false
+  },
+  {
+    "id": "1933-89-tris-speaker",
+    "number": 89,
+    "suffix": null,
+    "player": "Tris Speaker",
+    "lastName": "speaker",
+    "names": [
+      "tris"
+    ],
+    "team": "Kansas City Blues",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-90-jess-petty",
+    "number": 90,
+    "suffix": null,
+    "player": "Jess Petty",
+    "lastName": "petty",
+    "names": [
+      "jess",
+      "jesse"
+    ],
+    "team": "Minneapolis Millers",
+    "note": "Also listed as Jesse Petty.",
+    "disputed": false
+  },
+  {
+    "id": "1933-91-tom-zachary",
+    "number": 91,
+    "suffix": null,
+    "player": "Tom Zachary",
+    "lastName": "zachary",
+    "names": [
+      "tom"
+    ],
+    "team": "Boston Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-92-lou-gehrig",
+    "number": 92,
+    "suffix": null,
+    "player": "Lou Gehrig",
+    "lastName": "gehrig",
+    "names": [
+      "lou"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-93-john-welch",
+    "number": 93,
+    "suffix": null,
+    "player": "John Welch",
+    "lastName": "welch",
+    "names": [
+      "john"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-94-bill-walker",
+    "number": 94,
+    "suffix": null,
+    "player": "Bill Walker",
+    "lastName": "walker",
+    "names": [
+      "bill"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-95-alvin-crowder",
+    "number": 95,
+    "suffix": null,
+    "player": "Alvin Crowder",
+    "lastName": "crowder",
+    "names": [
+      "alvin"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-96-willis-hudlin",
+    "number": 96,
+    "suffix": null,
+    "player": "Willis Hudlin",
+    "lastName": "hudlin",
+    "names": [
+      "willis"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-97-joe-morrissey",
+    "number": 97,
+    "suffix": null,
+    "player": "Joe Morrissey",
+    "lastName": "morrissey",
+    "names": [
+      "joe",
+      "jo"
+    ],
+    "team": "Cincinnati Reds",
+    "note": "Baseball Cardpedia spells the last name Morrisey. T206Cards and Baseball Almanac list Morrissey. Also listed as Jo-Jo Morrissey.",
+    "disputed": false
+  },
+  {
+    "id": "1933-98-wally-berger",
+    "number": 98,
+    "suffix": null,
+    "player": "Wally Berger",
+    "lastName": "berger",
+    "names": [
+      "wally"
+    ],
+    "team": "Boston Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-99-tony-cuccinello",
+    "number": 99,
+    "suffix": null,
+    "player": "Tony Cuccinello",
+    "lastName": "cuccinello",
+    "names": [
+      "tony"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-100-george-uhle",
+    "number": 100,
+    "suffix": null,
+    "player": "George Uhle",
+    "lastName": "uhle",
+    "names": [
+      "george"
+    ],
+    "team": "Detroit Tigers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-101-dick-coffman",
+    "number": 101,
+    "suffix": null,
+    "player": "Dick Coffman",
+    "lastName": "coffman",
+    "names": [
+      "dick",
+      "richard"
+    ],
+    "team": "St. Louis Browns",
+    "note": "Also listed as Richard Coffman.",
+    "disputed": false
+  },
+  {
+    "id": "1933-102-travis-jackson",
+    "number": 102,
+    "suffix": null,
+    "player": "Travis Jackson",
+    "lastName": "jackson",
+    "names": [
+      "travis"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-103-earle-combs",
+    "number": 103,
+    "suffix": null,
+    "player": "Earle Combs",
+    "lastName": "combs",
+    "names": [
+      "earle"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-104-fred-marberry",
+    "number": 104,
+    "suffix": null,
+    "player": "Fred Marberry",
+    "lastName": "marberry",
+    "names": [
+      "fred",
+      "firpo"
+    ],
+    "team": "Detroit Tigers",
+    "note": "Also listed as Firpo Marberry.",
+    "disputed": false
+  },
+  {
+    "id": "1933-105-bernie-friberg",
+    "number": 105,
+    "suffix": null,
+    "player": "Bernie Friberg",
+    "lastName": "friberg",
+    "names": [
+      "bernie"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-106-nap-lajoie",
+    "number": 106,
+    "suffix": null,
+    "player": "Nap Lajoie",
+    "lastName": "lajoie",
+    "names": [
+      "nap"
+    ],
+    "team": "Cleveland Indians",
+    "note": "1934 mail-in, not packed in 1933.",
+    "disputed": false
+  },
+  {
+    "id": "1933-107-heinie-manush",
+    "number": 107,
+    "suffix": null,
+    "player": "Heinie Manush",
+    "lastName": "manush",
+    "names": [
+      "heinie"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-108-joe-kuhel",
+    "number": 108,
+    "suffix": null,
+    "player": "Joe Kuhel",
+    "lastName": "kuhel",
+    "names": [
+      "joe"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-109-joe-cronin",
+    "number": 109,
+    "suffix": null,
+    "player": "Joe Cronin",
+    "lastName": "cronin",
+    "names": [
+      "joe"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-110-goose-goslin",
+    "number": 110,
+    "suffix": null,
+    "player": "Goose Goslin",
+    "lastName": "goslin",
+    "names": [
+      "goose"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-111-monte-weaver",
+    "number": 111,
+    "suffix": null,
+    "player": "Monte Weaver",
+    "lastName": "weaver",
+    "names": [
+      "monte"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-112-fred-schulte",
+    "number": 112,
+    "suffix": null,
+    "player": "Fred Schulte",
+    "lastName": "schulte",
+    "names": [
+      "fred"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-113-ossie-bluege",
+    "number": 113,
+    "suffix": null,
+    "player": "Ossie Bluege",
+    "lastName": "bluege",
+    "names": [
+      "ossie"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-114-luke-sewell",
+    "number": 114,
+    "suffix": null,
+    "player": "Luke Sewell",
+    "lastName": "sewell",
+    "names": [
+      "luke"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-115-cliff-heathcote",
+    "number": 115,
+    "suffix": null,
+    "player": "Cliff Heathcote",
+    "lastName": "heathcote",
+    "names": [
+      "cliff"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-116-eddie-morgan",
+    "number": 116,
+    "suffix": null,
+    "player": "Eddie Morgan",
+    "lastName": "morgan",
+    "names": [
+      "eddie"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-117-rabbit-maranville",
+    "number": 117,
+    "suffix": null,
+    "player": "Rabbit Maranville",
+    "lastName": "maranville",
+    "names": [
+      "rabbit"
+    ],
+    "team": "Boston Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-118-val-picinich",
+    "number": 118,
+    "suffix": null,
+    "player": "Val Picinich",
+    "lastName": "picinich",
+    "names": [
+      "val"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-119-rogers-hornsby",
+    "number": 119,
+    "suffix": null,
+    "player": "Rogers Hornsby",
+    "lastName": "hornsby",
+    "names": [
+      "rogers"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-120-carl-reynolds",
+    "number": 120,
+    "suffix": null,
+    "player": "Carl Reynolds",
+    "lastName": "reynolds",
+    "names": [
+      "carl"
+    ],
+    "team": "St. Louis Browns",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-121-lefty-stewart",
+    "number": 121,
+    "suffix": null,
+    "player": "Lefty Stewart",
+    "lastName": "stewart",
+    "names": [
+      "lefty"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-122-alvin-crowder",
+    "number": 122,
+    "suffix": null,
+    "player": "Alvin Crowder",
+    "lastName": "crowder",
+    "names": [
+      "alvin"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-123-jack-russell",
+    "number": 123,
+    "suffix": null,
+    "player": "Jack Russell",
+    "lastName": "russell",
+    "names": [
+      "jack"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-124-earl-whitehill",
+    "number": 124,
+    "suffix": null,
+    "player": "Earl Whitehill",
+    "lastName": "whitehill",
+    "names": [
+      "earl"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-125-bill-terry",
+    "number": 125,
+    "suffix": null,
+    "player": "Bill Terry",
+    "lastName": "terry",
+    "names": [
+      "bill"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-126-jo-jo-moore",
+    "number": 126,
+    "suffix": null,
+    "player": "Jo-Jo Moore",
+    "lastName": "moore",
+    "names": [
+      "jo"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-127-mel-ott",
+    "number": 127,
+    "suffix": null,
+    "player": "Mel Ott",
+    "lastName": "ott",
+    "names": [
+      "mel"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-128-chuck-klein",
+    "number": 128,
+    "suffix": null,
+    "player": "Chuck Klein",
+    "lastName": "klein",
+    "names": [
+      "chuck"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-129-hal-schumacher",
+    "number": 129,
+    "suffix": null,
+    "player": "Hal Schumacher",
+    "lastName": "schumacher",
+    "names": [
+      "hal"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-130-freddie-fitzsimmons",
+    "number": 130,
+    "suffix": null,
+    "player": "Freddie Fitzsimmons",
+    "lastName": "fitzsimmons",
+    "names": [
+      "freddie"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-131-fred-frankhouse",
+    "number": 131,
+    "suffix": null,
+    "player": "Fred Frankhouse",
+    "lastName": "frankhouse",
+    "names": [
+      "fred"
+    ],
+    "team": "Boston Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-132-jim-elliott",
+    "number": 132,
+    "suffix": null,
+    "player": "Jim Elliott",
+    "lastName": "elliott",
+    "names": [
+      "jim",
+      "jumbo"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": "Also listed as Jumbo Elliott.",
+    "disputed": false
+  },
+  {
+    "id": "1933-133-fred-lindstrom",
+    "number": 133,
+    "suffix": null,
+    "player": "Fred Lindstrom",
+    "lastName": "lindstrom",
+    "names": [
+      "fred",
+      "freddie"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": "Also listed as Freddie Lindstrom.",
+    "disputed": false
+  },
+  {
+    "id": "1933-134-sam-rice",
+    "number": 134,
+    "suffix": null,
+    "player": "Sam Rice",
+    "lastName": "rice",
+    "names": [
+      "sam"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-135-woody-english",
+    "number": 135,
+    "suffix": null,
+    "player": "Woody English",
+    "lastName": "english",
+    "names": [
+      "woody"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-136-flint-rhem",
+    "number": 136,
+    "suffix": null,
+    "player": "Flint Rhem",
+    "lastName": "rhem",
+    "names": [
+      "flint"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-137-red-lucas",
+    "number": 137,
+    "suffix": null,
+    "player": "Red Lucas",
+    "lastName": "lucas",
+    "names": [
+      "red"
+    ],
+    "team": "Cincinnati Reds",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-138-herb-pennock",
+    "number": 138,
+    "suffix": null,
+    "player": "Herb Pennock",
+    "lastName": "pennock",
+    "names": [
+      "herb"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-139-ben-cantwell",
+    "number": 139,
+    "suffix": null,
+    "player": "Ben Cantwell",
+    "lastName": "cantwell",
+    "names": [
+      "ben"
+    ],
+    "team": "Boston Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-140-bump-hadley",
+    "number": 140,
+    "suffix": null,
+    "player": "Bump Hadley",
+    "lastName": "hadley",
+    "names": [
+      "bump"
+    ],
+    "team": "St. Louis Browns",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-141-ray-benge",
+    "number": 141,
+    "suffix": null,
+    "player": "Ray Benge",
+    "lastName": "benge",
+    "names": [
+      "ray"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-142-paul-richards",
+    "number": 142,
+    "suffix": null,
+    "player": "Paul Richards",
+    "lastName": "richards",
+    "names": [
+      "paul"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-143-glenn-wright",
+    "number": 143,
+    "suffix": null,
+    "player": "Glenn Wright",
+    "lastName": "wright",
+    "names": [
+      "glenn"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-144-babe-ruth",
+    "number": 144,
+    "suffix": null,
+    "player": "Babe Ruth",
+    "lastName": "ruth",
+    "names": [
+      "babe"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-145-rube-walberg",
+    "number": 145,
+    "suffix": null,
+    "player": "Rube Walberg",
+    "lastName": "walberg",
+    "names": [
+      "rube"
+    ],
+    "team": "Philadelphia Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-146-lefty-stewart",
+    "number": 146,
+    "suffix": null,
+    "player": "Lefty Stewart",
+    "lastName": "stewart",
+    "names": [
+      "lefty"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-147-leo-durocher",
+    "number": 147,
+    "suffix": null,
+    "player": "Leo Durocher",
+    "lastName": "durocher",
+    "names": [
+      "leo"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-148-eddie-farrell",
+    "number": 148,
+    "suffix": null,
+    "player": "Eddie Farrell",
+    "lastName": "farrell",
+    "names": [
+      "eddie",
+      "doc"
+    ],
+    "team": "New York Yankees",
+    "note": "Also listed as Doc Farrell.",
+    "disputed": false
+  },
+  {
+    "id": "1933-149-babe-ruth",
+    "number": 149,
+    "suffix": null,
+    "player": "Babe Ruth",
+    "lastName": "ruth",
+    "names": [
+      "babe"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-150-ray-kolp",
+    "number": 150,
+    "suffix": null,
+    "player": "Ray Kolp",
+    "lastName": "kolp",
+    "names": [
+      "ray"
+    ],
+    "team": "Cincinnati Reds",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-151-jake-flowers",
+    "number": 151,
+    "suffix": null,
+    "player": "Jake Flowers",
+    "lastName": "flowers",
+    "names": [
+      "jake"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-152-zack-taylor",
+    "number": 152,
+    "suffix": null,
+    "player": "Zack Taylor",
+    "lastName": "taylor",
+    "names": [
+      "zack"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-153-buddy-myer",
+    "number": 153,
+    "suffix": null,
+    "player": "Buddy Myer",
+    "lastName": "myer",
+    "names": [
+      "buddy"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-154-jimmie-foxx",
+    "number": 154,
+    "suffix": null,
+    "player": "Jimmie Foxx",
+    "lastName": "foxx",
+    "names": [
+      "jimmie"
+    ],
+    "team": "Philadelphia Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-155-joe-judge",
+    "number": 155,
+    "suffix": null,
+    "player": "Joe Judge",
+    "lastName": "judge",
+    "names": [
+      "joe"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-156-danny-macfayden",
+    "number": 156,
+    "suffix": null,
+    "player": "Danny MacFayden",
+    "lastName": "macfayden",
+    "names": [
+      "danny"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-157-sam-byrd",
+    "number": 157,
+    "suffix": null,
+    "player": "Sam Byrd",
+    "lastName": "byrd",
+    "names": [
+      "sam",
+      "sammy"
+    ],
+    "team": "New York Yankees",
+    "note": "Also listed as Sammy Byrd.",
+    "disputed": false
+  },
+  {
+    "id": "1933-158-moe-berg",
+    "number": 158,
+    "suffix": null,
+    "player": "Moe Berg",
+    "lastName": "berg",
+    "names": [
+      "moe"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-159-ossie-bluege",
+    "number": 159,
+    "suffix": null,
+    "player": "Ossie Bluege",
+    "lastName": "bluege",
+    "names": [
+      "ossie"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-160-lou-gehrig",
+    "number": 160,
+    "suffix": null,
+    "player": "Lou Gehrig",
+    "lastName": "gehrig",
+    "names": [
+      "lou"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-161-al-spohrer",
+    "number": 161,
+    "suffix": null,
+    "player": "Al Spohrer",
+    "lastName": "spohrer",
+    "names": [
+      "al"
+    ],
+    "team": "Boston Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-162-leo-mangum",
+    "number": 162,
+    "suffix": null,
+    "player": "Leo Mangum",
+    "lastName": "mangum",
+    "names": [
+      "leo"
+    ],
+    "team": "Boston Braves",
+    "note": "Baseball Cardpedia spells the last name Magnum. T206Cards and Baseball Almanac list Leo Mangum.",
+    "disputed": false
+  },
+  {
+    "id": "1933-163-luke-sewell",
+    "number": 163,
+    "suffix": null,
+    "player": "Luke Sewell",
+    "lastName": "sewell",
+    "names": [
+      "luke"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-164-lloyd-waner",
+    "number": 164,
+    "suffix": null,
+    "player": "Lloyd Waner",
+    "lastName": "waner",
+    "names": [
+      "lloyd"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-165-joe-sewell",
+    "number": 165,
+    "suffix": null,
+    "player": "Joe Sewell",
+    "lastName": "sewell",
+    "names": [
+      "joe"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-166-sam-west",
+    "number": 166,
+    "suffix": null,
+    "player": "Sam West",
+    "lastName": "west",
+    "names": [
+      "sam"
+    ],
+    "team": "St. Louis Browns",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-167-jack-russell",
+    "number": 167,
+    "suffix": null,
+    "player": "Jack Russell",
+    "lastName": "russell",
+    "names": [
+      "jack"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-168-goose-goslin",
+    "number": 168,
+    "suffix": null,
+    "player": "Goose Goslin",
+    "lastName": "goslin",
+    "names": [
+      "goose"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-169-al-thomas",
+    "number": 169,
+    "suffix": null,
+    "player": "Al Thomas",
+    "lastName": "thomas",
+    "names": [
+      "al",
+      "tommy"
+    ],
+    "team": "Washington Senators",
+    "note": "Also listed as Tommy Thomas.",
+    "disputed": false
+  },
+  {
+    "id": "1933-170-harry-mccurdy",
+    "number": 170,
+    "suffix": null,
+    "player": "Harry McCurdy",
+    "lastName": "mccurdy",
+    "names": [
+      "harry"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": "Baseball Cardpedia spells the last name McGurdy. T206Cards and Baseball Almanac list Harry McCurdy.",
+    "disputed": false
+  },
+  {
+    "id": "1933-171-charley-jamieson",
+    "number": 171,
+    "suffix": null,
+    "player": "Charley Jamieson",
+    "lastName": "jamieson",
+    "names": [
+      "charley",
+      "charlie"
+    ],
+    "team": "Cleveland Indians",
+    "note": "Also listed as Charlie Jamieson.",
+    "disputed": false
+  },
+  {
+    "id": "1933-172-billy-hargrave",
+    "number": 172,
+    "suffix": null,
+    "player": "Billy Hargrave",
+    "lastName": "hargrave",
+    "names": [
+      "billy",
+      "pinky"
+    ],
+    "team": "Boston Braves",
+    "note": "Also listed as Pinky Hargrave.",
+    "disputed": false
+  },
+  {
+    "id": "1933-173-roscoe-holm",
+    "number": 173,
+    "suffix": null,
+    "player": "Roscoe Holm",
+    "lastName": "holm",
+    "names": [
+      "roscoe"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-174-curly-ogden",
+    "number": 174,
+    "suffix": null,
+    "player": "Curly Ogden",
+    "lastName": "ogden",
+    "names": [
+      "curly"
+    ],
+    "team": "Montreal Royals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-175-dan-howley",
+    "number": 175,
+    "suffix": null,
+    "player": "Dan Howley",
+    "lastName": "howley",
+    "names": [
+      "dan"
+    ],
+    "team": "Toronto Maple Leafs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-176-john-ogden",
+    "number": 176,
+    "suffix": null,
+    "player": "John Ogden",
+    "lastName": "ogden",
+    "names": [
+      "john"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-177-walter-french",
+    "number": 177,
+    "suffix": null,
+    "player": "Walter French",
+    "lastName": "french",
+    "names": [
+      "walter"
+    ],
+    "team": "Knoxville Smokies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-178-jackie-warner",
+    "number": 178,
+    "suffix": null,
+    "player": "Jackie Warner",
+    "lastName": "warner",
+    "names": [
+      "jackie"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-179-fred-leach",
+    "number": 179,
+    "suffix": null,
+    "player": "Fred Leach",
+    "lastName": "leach",
+    "names": [
+      "fred",
+      "freddy"
+    ],
+    "team": "Boston Braves",
+    "note": "Also listed as Freddy Leach.",
+    "disputed": false
+  },
+  {
+    "id": "1933-180-eddie-moore",
+    "number": 180,
+    "suffix": null,
+    "player": "Eddie Moore",
+    "lastName": "moore",
+    "names": [
+      "eddie"
+    ],
+    "team": "New Orleans Pelicans",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-181-babe-ruth",
+    "number": 181,
+    "suffix": null,
+    "player": "Babe Ruth",
+    "lastName": "ruth",
+    "names": [
+      "babe"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-182-andy-high",
+    "number": 182,
+    "suffix": null,
+    "player": "Andy High",
+    "lastName": "high",
+    "names": [
+      "andy"
+    ],
+    "team": "Columbus Red Birds",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-183-rube-walberg",
+    "number": 183,
+    "suffix": null,
+    "player": "Rube Walberg",
+    "lastName": "walberg",
+    "names": [
+      "rube"
+    ],
+    "team": "Philadelphia Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-184-charley-berry",
+    "number": 184,
+    "suffix": null,
+    "player": "Charley Berry",
+    "lastName": "berry",
+    "names": [
+      "charley",
+      "charlie"
+    ],
+    "team": "Chicago White Sox",
+    "note": "Also listed as Charlie Berry.",
+    "disputed": false
+  },
+  {
+    "id": "1933-185-bob-smith",
+    "number": 185,
+    "suffix": null,
+    "player": "Bob Smith",
+    "lastName": "smith",
+    "names": [
+      "bob"
+    ],
+    "team": "Boston Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-186-johnny-schulte",
+    "number": 186,
+    "suffix": null,
+    "player": "Johnny Schulte",
+    "lastName": "schulte",
+    "names": [
+      "johnny"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-187-heinie-manush",
+    "number": 187,
+    "suffix": null,
+    "player": "Heinie Manush",
+    "lastName": "manush",
+    "names": [
+      "heinie"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-188-rogers-hornsby",
+    "number": 188,
+    "suffix": null,
+    "player": "Rogers Hornsby",
+    "lastName": "hornsby",
+    "names": [
+      "rogers"
+    ],
+    "team": "St. Louis Browns",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-189-joe-cronin",
+    "number": 189,
+    "suffix": null,
+    "player": "Joe Cronin",
+    "lastName": "cronin",
+    "names": [
+      "joe"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-190-fred-schulte",
+    "number": 190,
+    "suffix": null,
+    "player": "Fred Schulte",
+    "lastName": "schulte",
+    "names": [
+      "fred"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-191-ben-chapman",
+    "number": 191,
+    "suffix": null,
+    "player": "Ben Chapman",
+    "lastName": "chapman",
+    "names": [
+      "ben"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-192-walter-brown",
+    "number": 192,
+    "suffix": null,
+    "player": "Walter Brown",
+    "lastName": "brown",
+    "names": [
+      "walter"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-193-lyn-lary",
+    "number": 193,
+    "suffix": null,
+    "player": "Lyn Lary",
+    "lastName": "lary",
+    "names": [
+      "lyn"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-194-earl-averill",
+    "number": 194,
+    "suffix": null,
+    "player": "Earl Averill",
+    "lastName": "averill",
+    "names": [
+      "earl"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-195-evar-swanson",
+    "number": 195,
+    "suffix": null,
+    "player": "Evar Swanson",
+    "lastName": "swanson",
+    "names": [
+      "evar"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-196-roy-mahaffey",
+    "number": 196,
+    "suffix": null,
+    "player": "Roy Mahaffey",
+    "lastName": "mahaffey",
+    "names": [
+      "roy"
+    ],
+    "team": "Philadelphia Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-197-rick-ferrell",
+    "number": 197,
+    "suffix": null,
+    "player": "Rick Ferrell",
+    "lastName": "ferrell",
+    "names": [
+      "rick"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-198-jack-burns",
+    "number": 198,
+    "suffix": null,
+    "player": "Jack Burns",
+    "lastName": "burns",
+    "names": [
+      "jack"
+    ],
+    "team": "St. Louis Browns",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-199-tom-bridges",
+    "number": 199,
+    "suffix": null,
+    "player": "Tom Bridges",
+    "lastName": "bridges",
+    "names": [
+      "tom",
+      "tommy"
+    ],
+    "team": "Detroit Tigers",
+    "note": "Also listed as Tommy Bridges.",
+    "disputed": false
+  },
+  {
+    "id": "1933-200-bill-hallahan",
+    "number": 200,
+    "suffix": null,
+    "player": "Bill Hallahan",
+    "lastName": "hallahan",
+    "names": [
+      "bill"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-201-ernie-orsatti",
+    "number": 201,
+    "suffix": null,
+    "player": "Ernie Orsatti",
+    "lastName": "orsatti",
+    "names": [
+      "ernie"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-202-gabby-hartnett",
+    "number": 202,
+    "suffix": null,
+    "player": "Gabby Hartnett",
+    "lastName": "hartnett",
+    "names": [
+      "gabby"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-203-lon-warneke",
+    "number": 203,
+    "suffix": null,
+    "player": "Lon Warneke",
+    "lastName": "warneke",
+    "names": [
+      "lon"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-204-riggs-stephenson",
+    "number": 204,
+    "suffix": null,
+    "player": "Riggs Stephenson",
+    "lastName": "stephenson",
+    "names": [
+      "riggs"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-205-heinie-meine",
+    "number": 205,
+    "suffix": null,
+    "player": "Heinie Meine",
+    "lastName": "meine",
+    "names": [
+      "heinie"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": "Baseball Cardpedia spells the last name Meinie. T206Cards and Baseball Almanac list Heinie Meine.",
+    "disputed": false
+  },
+  {
+    "id": "1933-206-gus-suhr",
+    "number": 206,
+    "suffix": null,
+    "player": "Gus Suhr",
+    "lastName": "suhr",
+    "names": [
+      "gus"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-207-mel-ott",
+    "number": 207,
+    "suffix": null,
+    "player": "Mel Ott",
+    "lastName": "ott",
+    "names": [
+      "mel"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-208-bernie-james",
+    "number": 208,
+    "suffix": null,
+    "player": "Bernie James",
+    "lastName": "james",
+    "names": [
+      "bernie"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-209-dolf-luque",
+    "number": 209,
+    "suffix": null,
+    "player": "Dolf Luque",
+    "lastName": "luque",
+    "names": [
+      "dolf"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-210-virgil-davis",
+    "number": 210,
+    "suffix": null,
+    "player": "Virgil Davis",
+    "lastName": "davis",
+    "names": [
+      "virgil"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-211-hack-wilson",
+    "number": 211,
+    "suffix": null,
+    "player": "Hack Wilson",
+    "lastName": "wilson",
+    "names": [
+      "hack"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-212-billy-urbanski",
+    "number": 212,
+    "suffix": null,
+    "player": "Billy Urbanski",
+    "lastName": "urbanski",
+    "names": [
+      "billy"
+    ],
+    "team": "Boston Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-213-sparky-adams",
+    "number": 213,
+    "suffix": null,
+    "player": "Sparky Adams",
+    "lastName": "adams",
+    "names": [
+      "sparky"
+    ],
+    "team": "Cincinnati Reds",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-214-john-kerr",
+    "number": 214,
+    "suffix": null,
+    "player": "John Kerr",
+    "lastName": "kerr",
+    "names": [
+      "john"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-215-russ-van-atta",
+    "number": 215,
+    "suffix": null,
+    "player": "Russ Van Atta",
+    "lastName": "atta",
+    "names": [
+      "russ"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-216-lefty-gomez",
+    "number": 216,
+    "suffix": null,
+    "player": "Lefty Gomez",
+    "lastName": "gomez",
+    "names": [
+      "lefty",
+      "vernon"
+    ],
+    "team": "New York Yankees",
+    "note": "Also listed as Vernon Gomez.",
+    "disputed": false
+  },
+  {
+    "id": "1933-217-frankie-crosetti",
+    "number": 217,
+    "suffix": null,
+    "player": "Frankie Crosetti",
+    "lastName": "crosetti",
+    "names": [
+      "frankie"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-218-wes-ferrell",
+    "number": 218,
+    "suffix": null,
+    "player": "Wes Ferrell",
+    "lastName": "ferrell",
+    "names": [
+      "wes"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-219-mule-haas",
+    "number": 219,
+    "suffix": null,
+    "player": "Mule Haas",
+    "lastName": "haas",
+    "names": [
+      "mule"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-220-lefty-grove",
+    "number": 220,
+    "suffix": null,
+    "player": "Lefty Grove",
+    "lastName": "grove",
+    "names": [
+      "lefty"
+    ],
+    "team": "Philadelphia Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-221-dale-alexander",
+    "number": 221,
+    "suffix": null,
+    "player": "Dale Alexander",
+    "lastName": "alexander",
+    "names": [
+      "dale"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-222-charlie-gehringer",
+    "number": 222,
+    "suffix": null,
+    "player": "Charlie Gehringer",
+    "lastName": "gehringer",
+    "names": [
+      "charlie"
+    ],
+    "team": "Detroit Tigers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-223-dizzy-dean",
+    "number": 223,
+    "suffix": null,
+    "player": "Dizzy Dean",
+    "lastName": "dean",
+    "names": [
+      "dizzy"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-224-frank-demaree",
+    "number": 224,
+    "suffix": null,
+    "player": "Frank Demaree",
+    "lastName": "demaree",
+    "names": [
+      "frank"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-225-billy-jurges",
+    "number": 225,
+    "suffix": null,
+    "player": "Billy Jurges",
+    "lastName": "jurges",
+    "names": [
+      "billy"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-226-charley-root",
+    "number": 226,
+    "suffix": null,
+    "player": "Charley Root",
+    "lastName": "root",
+    "names": [
+      "charley",
+      "charlie"
+    ],
+    "team": "Chicago Cubs",
+    "note": "Also listed as Charlie Root.",
+    "disputed": false
+  },
+  {
+    "id": "1933-227-billy-herman",
+    "number": 227,
+    "suffix": null,
+    "player": "Billy Herman",
+    "lastName": "herman",
+    "names": [
+      "billy"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-228-tony-piet",
+    "number": 228,
+    "suffix": null,
+    "player": "Tony Piet",
+    "lastName": "piet",
+    "names": [
+      "tony"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-229-arky-vaughan",
+    "number": 229,
+    "suffix": null,
+    "player": "Arky Vaughan",
+    "lastName": "vaughan",
+    "names": [
+      "arky"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-230-carl-hubbell",
+    "number": 230,
+    "suffix": null,
+    "player": "Carl Hubbell",
+    "lastName": "hubbell",
+    "names": [
+      "carl"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-231-jo-jo-moore",
+    "number": 231,
+    "suffix": null,
+    "player": "Jo-Jo Moore",
+    "lastName": "moore",
+    "names": [
+      "jo"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-232-lefty-o-doul",
+    "number": 232,
+    "suffix": null,
+    "player": "Lefty O'Doul",
+    "lastName": "doul",
+    "names": [
+      "lefty"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-233-johnny-vergez",
+    "number": 233,
+    "suffix": null,
+    "player": "Johnny Vergez",
+    "lastName": "vergez",
+    "names": [
+      "johnny"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-234-carl-hubbell",
+    "number": 234,
+    "suffix": null,
+    "player": "Carl Hubbell",
+    "lastName": "hubbell",
+    "names": [
+      "carl"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-235-freddie-fitzsimmons",
+    "number": 235,
+    "suffix": null,
+    "player": "Freddie Fitzsimmons",
+    "lastName": "fitzsimmons",
+    "names": [
+      "freddie"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-236-george-davis",
+    "number": 236,
+    "suffix": null,
+    "player": "George Davis",
+    "lastName": "davis",
+    "names": [
+      "george"
+    ],
+    "team": "New York Giants",
+    "note": "George Davis on Card",
+    "disputed": false
+  },
+  {
+    "id": "1933-237-gus-mancuso",
+    "number": 237,
+    "suffix": null,
+    "player": "Gus Mancuso",
+    "lastName": "mancuso",
+    "names": [
+      "gus"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-238-hughie-critz",
+    "number": 238,
+    "suffix": null,
+    "player": "Hughie Critz",
+    "lastName": "critz",
+    "names": [
+      "hughie"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1933-239-leroy-parmelee",
+    "number": 239,
+    "suffix": null,
+    "player": "Leroy Parmelee",
+    "lastName": "parmelee",
+    "names": [
+      "leroy"
+    ],
+    "team": "New York Giants",
+    "note": "Baseball Cardpedia spells the last name Parmalee. T206Cards lists Leroy Parmelee and Baseball Almanac lists Roy Parmelee.",
+    "disputed": false
+  },
+  {
+    "id": "1933-240-hal-schumacher",
+    "number": 240,
+    "suffix": null,
+    "player": "Hal Schumacher",
+    "lastName": "schumacher",
+    "names": [
+      "hal",
+      "harold"
+    ],
+    "team": "New York Giants",
+    "note": "Baseball Cardpedia spells the last name Schumaker. T206Cards and Baseball Almanac list Schumacher. Also listed as Harold Schumacher.",
+    "disputed": false
+  }
+]

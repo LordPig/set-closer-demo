@@ -154,25 +154,17 @@ describe("source adapters", () => {
 
 describe("watchlist", () => {
   it("ships a 1952 tab and a 1955 tab", () => {
-    expect(collections.map((collection) => collection.id)).toEqual(["1952-topps", "1955-topps"]);
+    expect(collections.map((collection) => collection.id)).toEqual(["1952-topps", "1955-topps", "1933-goudey"]);
     expect(setProfile).toMatchObject({ name: "1952 Topps", year: 1952, brand: "Topps", checklistMax: 407 });
-    expect(watchlist.map((card) => card.id)).toEqual(["pafko-1", "mays-261", "mantle-311", "robinson-312", "mathews-407"]);
+    expect(watchlist.map((card) => card.id)).toEqual(expect.arrayContaining(["pafko-1", "mays-261", "mantle-311", "robinson-312", "mathews-407"]));
+    expect(watchlist).toHaveLength(407);
     expect(collections[1]?.profile).toMatchObject({ name: "1955 Topps", year: 1955, checklistMax: 210 });
-    expect(collections[1]?.cards.map((card) => card.number)).toEqual([123, 124, 164, 47, 210]);
+    expect(collections[1]?.cards.map((card) => card.id)).toEqual(expect.arrayContaining(["koufax-123", "killebrew-124", "clemente-164", "aaron-47", "snider-210"]));
+    expect(collections[1]?.cards).toHaveLength(206);
     const ids = collections.flatMap((collection) => collection.cards.map((card) => card.id));
     expect(new Set(ids).size).toBe(ids.length);
-    expect(collections.flatMap((collection) => collection.cards.map((card) => card.player))).toEqual([
-      "Andy Pafko",
-      "Willie Mays",
-      "Mickey Mantle",
-      "Jackie Robinson",
-      "Eddie Mathews",
-      "Sandy Koufax",
-      "Harmon Killebrew",
-      "Roberto Clemente",
-      "Hank Aaron",
-      "Duke Snider",
-    ]);
+    const players = collections.flatMap((collection) => collection.cards.map((card) => card.player));
+    expect(players).toEqual(expect.arrayContaining(["Andy Pafko", "Willie Mays", "Mickey Mantle", "Duke Snider", "Benny Bengough"]));
   });
 });
 

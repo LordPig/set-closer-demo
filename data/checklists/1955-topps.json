@@ -1,0 +1,2706 @@
+[
+  {
+    "id": "1955-1-dusty-rhodes",
+    "number": 1,
+    "suffix": null,
+    "player": "Dusty Rhodes",
+    "lastName": "rhodes",
+    "names": [
+      "dusty"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-2-ted-williams",
+    "number": 2,
+    "suffix": null,
+    "player": "Ted Williams",
+    "lastName": "williams",
+    "names": [
+      "ted"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-3-art-fowler",
+    "number": 3,
+    "suffix": null,
+    "player": "Art Fowler",
+    "lastName": "fowler",
+    "names": [
+      "art"
+    ],
+    "team": "Cincinnati Redlegs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-4-al-kaline",
+    "number": 4,
+    "suffix": null,
+    "player": "Al Kaline",
+    "lastName": "kaline",
+    "names": [
+      "al"
+    ],
+    "team": "Detroit Tigers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-5-jim-gilliam",
+    "number": 5,
+    "suffix": null,
+    "player": "Jim Gilliam",
+    "lastName": "gilliam",
+    "names": [
+      "jim"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-6-stan-hack",
+    "number": 6,
+    "suffix": null,
+    "player": "Stan Hack",
+    "lastName": "hack",
+    "names": [
+      "stan"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-7-jim-hegan",
+    "number": 7,
+    "suffix": null,
+    "player": "Jim Hegan",
+    "lastName": "hegan",
+    "names": [
+      "jim"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-8-hal-smith",
+    "number": 8,
+    "suffix": null,
+    "player": "Hal Smith",
+    "lastName": "smith",
+    "names": [
+      "hal",
+      "harold"
+    ],
+    "team": "Baltimore Orioles",
+    "note": "Also listed as Harold Smith.",
+    "disputed": false
+  },
+  {
+    "id": "1955-9-bob-miller",
+    "number": 9,
+    "suffix": null,
+    "player": "Bob Miller",
+    "lastName": "miller",
+    "names": [
+      "bob"
+    ],
+    "team": "Detroit Tigers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-10-bob-keegan",
+    "number": 10,
+    "suffix": null,
+    "player": "Bob Keegan",
+    "lastName": "keegan",
+    "names": [
+      "bob"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-11-ferris-fain",
+    "number": 11,
+    "suffix": null,
+    "player": "Ferris Fain",
+    "lastName": "fain",
+    "names": [
+      "ferris"
+    ],
+    "team": "Detroit Tigers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-12-jake-thies",
+    "number": 12,
+    "suffix": null,
+    "player": "Jake Thies",
+    "lastName": "thies",
+    "names": [
+      "jake"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-13-fred-marsh",
+    "number": 13,
+    "suffix": null,
+    "player": "Fred Marsh",
+    "lastName": "marsh",
+    "names": [
+      "fred"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-14-jim-finigan",
+    "number": 14,
+    "suffix": null,
+    "player": "Jim Finigan",
+    "lastName": "finigan",
+    "names": [
+      "jim"
+    ],
+    "team": "Kansas City Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-15-jim-pendleton",
+    "number": 15,
+    "suffix": null,
+    "player": "Jim Pendleton",
+    "lastName": "pendleton",
+    "names": [
+      "jim"
+    ],
+    "team": "Milwaukee Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-16-roy-sievers",
+    "number": 16,
+    "suffix": null,
+    "player": "Roy Sievers",
+    "lastName": "sievers",
+    "names": [
+      "roy"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-17-bobby-hofman",
+    "number": 17,
+    "suffix": null,
+    "player": "Bobby Hofman",
+    "lastName": "hofman",
+    "names": [
+      "bobby"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-18-russ-kemmerer",
+    "number": 18,
+    "suffix": null,
+    "player": "Russ Kemmerer",
+    "lastName": "kemmerer",
+    "names": [
+      "russ"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-19-billy-herman",
+    "number": 19,
+    "suffix": null,
+    "player": "Billy Herman",
+    "lastName": "herman",
+    "names": [
+      "billy"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-20-andy-carey",
+    "number": 20,
+    "suffix": null,
+    "player": "Andy Carey",
+    "lastName": "carey",
+    "names": [
+      "andy"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-21-alex-grammas",
+    "number": 21,
+    "suffix": null,
+    "player": "Alex Grammas",
+    "lastName": "grammas",
+    "names": [
+      "alex"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-22-bill-skowron",
+    "number": 22,
+    "suffix": null,
+    "player": "Bill Skowron",
+    "lastName": "skowron",
+    "names": [
+      "bill"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-23-jack-parks",
+    "number": 23,
+    "suffix": null,
+    "player": "Jack Parks",
+    "lastName": "parks",
+    "names": [
+      "jack"
+    ],
+    "team": "Milwaukee Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-24-hal-newhouser",
+    "number": 24,
+    "suffix": null,
+    "player": "Hal Newhouser",
+    "lastName": "newhouser",
+    "names": [
+      "hal"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-25-johnny-podres",
+    "number": 25,
+    "suffix": null,
+    "player": "Johnny Podres",
+    "lastName": "podres",
+    "names": [
+      "johnny"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-26-dick-groat",
+    "number": 26,
+    "suffix": null,
+    "player": "Dick Groat",
+    "lastName": "groat",
+    "names": [
+      "dick"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-27-billy-gardner",
+    "number": 27,
+    "suffix": null,
+    "player": "Billy Gardner",
+    "lastName": "gardner",
+    "names": [
+      "billy"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-28-ernie-banks",
+    "number": 28,
+    "suffix": null,
+    "player": "Ernie Banks",
+    "lastName": "banks",
+    "names": [
+      "ernie"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-29-herm-wehmeier",
+    "number": 29,
+    "suffix": null,
+    "player": "Herm Wehmeier",
+    "lastName": "wehmeier",
+    "names": [
+      "herm",
+      "herman"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": "Herman Wehmeier on Card Also listed as Herman Wehmeier.",
+    "disputed": false
+  },
+  {
+    "id": "1955-30-vic-power",
+    "number": 30,
+    "suffix": null,
+    "player": "Vic Power",
+    "lastName": "power",
+    "names": [
+      "vic"
+    ],
+    "team": "Kansas City Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-31-warren-spahn",
+    "number": 31,
+    "suffix": null,
+    "player": "Warren Spahn",
+    "lastName": "spahn",
+    "names": [
+      "warren"
+    ],
+    "team": "Milwaukee Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-32-ed-mcghee",
+    "number": 32,
+    "suffix": null,
+    "player": "Ed McGhee",
+    "lastName": "mcghee",
+    "names": [
+      "ed",
+      "warren"
+    ],
+    "team": "Chicago White Sox",
+    "note": "Also listed as Warren McGhee.",
+    "disputed": false
+  },
+  {
+    "id": "1955-33-tom-qualters",
+    "number": 33,
+    "suffix": null,
+    "player": "Tom Qualters",
+    "lastName": "qualters",
+    "names": [
+      "tom"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-34-wayne-terwilliger",
+    "number": 34,
+    "suffix": null,
+    "player": "Wayne Terwilliger",
+    "lastName": "terwilliger",
+    "names": [
+      "wayne"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-35-dave-jolly",
+    "number": 35,
+    "suffix": null,
+    "player": "Dave Jolly",
+    "lastName": "jolly",
+    "names": [
+      "dave"
+    ],
+    "team": "Milwaukee Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-36-leo-kiely",
+    "number": 36,
+    "suffix": null,
+    "player": "Leo Kiely",
+    "lastName": "kiely",
+    "names": [
+      "leo"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-37-joe-cunningham",
+    "number": 37,
+    "suffix": null,
+    "player": "Joe Cunningham",
+    "lastName": "cunningham",
+    "names": [
+      "joe"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-38-bob-turley",
+    "number": 38,
+    "suffix": null,
+    "player": "Bob Turley",
+    "lastName": "turley",
+    "names": [
+      "bob"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-39-bill-glynn",
+    "number": 39,
+    "suffix": null,
+    "player": "Bill Glynn",
+    "lastName": "glynn",
+    "names": [
+      "bill"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-40-don-hoak",
+    "number": 40,
+    "suffix": null,
+    "player": "Don Hoak",
+    "lastName": "hoak",
+    "names": [
+      "don"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-41-chuck-stobbs",
+    "number": 41,
+    "suffix": null,
+    "player": "Chuck Stobbs",
+    "lastName": "stobbs",
+    "names": [
+      "chuck"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-42-windy-mccall",
+    "number": 42,
+    "suffix": null,
+    "player": "Windy McCall",
+    "lastName": "mccall",
+    "names": [
+      "windy"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-43-harvey-haddix",
+    "number": 43,
+    "suffix": null,
+    "player": "Harvey Haddix",
+    "lastName": "haddix",
+    "names": [
+      "harvey"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-44-corky-valentine",
+    "number": 44,
+    "suffix": null,
+    "player": "Corky Valentine",
+    "lastName": "valentine",
+    "names": [
+      "corky",
+      "harold"
+    ],
+    "team": "Cincinnati Redlegs",
+    "note": "Also listed as Harold Valentine.",
+    "disputed": false
+  },
+  {
+    "id": "1955-45-hank-sauer",
+    "number": 45,
+    "suffix": null,
+    "player": "Hank Sauer",
+    "lastName": "sauer",
+    "names": [
+      "hank"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-46-ted-kazanski",
+    "number": 46,
+    "suffix": null,
+    "player": "Ted Kazanski",
+    "lastName": "kazanski",
+    "names": [
+      "ted"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "aaron-47",
+    "number": 47,
+    "suffix": null,
+    "player": "Hank Aaron",
+    "lastName": "aaron",
+    "names": [
+      "hank",
+      "henry"
+    ],
+    "team": "Milwaukee Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-48-bob-kennedy",
+    "number": 48,
+    "suffix": null,
+    "player": "Bob Kennedy",
+    "lastName": "kennedy",
+    "names": [
+      "bob"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-49-j-w-porter",
+    "number": 49,
+    "suffix": null,
+    "player": "J.W. Porter",
+    "lastName": "porter",
+    "names": [
+      "j",
+      "jay"
+    ],
+    "team": "Detroit Tigers",
+    "note": "J.W. Porter on Card Also listed as Jay Porter.",
+    "disputed": false
+  },
+  {
+    "id": "1955-50-jackie-robinson",
+    "number": 50,
+    "suffix": null,
+    "player": "Jackie Robinson",
+    "lastName": "robinson",
+    "names": [
+      "jackie"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-51-jim-hughes",
+    "number": 51,
+    "suffix": null,
+    "player": "Jim Hughes",
+    "lastName": "hughes",
+    "names": [
+      "jim"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-52-bill-tremel",
+    "number": 52,
+    "suffix": null,
+    "player": "Bill Tremel",
+    "lastName": "tremel",
+    "names": [
+      "bill"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-53-bill-taylor",
+    "number": 53,
+    "suffix": null,
+    "player": "Bill Taylor",
+    "lastName": "taylor",
+    "names": [
+      "bill"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-54-lou-limmer",
+    "number": 54,
+    "suffix": null,
+    "player": "Lou Limmer",
+    "lastName": "limmer",
+    "names": [
+      "lou"
+    ],
+    "team": "Kansas City Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-55-rip-repulski",
+    "number": 55,
+    "suffix": null,
+    "player": "Rip Repulski",
+    "lastName": "repulski",
+    "names": [
+      "rip"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-56-ray-jablonski",
+    "number": 56,
+    "suffix": null,
+    "player": "Ray Jablonski",
+    "lastName": "jablonski",
+    "names": [
+      "ray"
+    ],
+    "team": "Cincinnati Redlegs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-57-billy-o-dell",
+    "number": 57,
+    "suffix": null,
+    "player": "Billy O'Dell",
+    "lastName": "dell",
+    "names": [
+      "billy"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-58-jim-rivera",
+    "number": 58,
+    "suffix": null,
+    "player": "Jim Rivera",
+    "lastName": "rivera",
+    "names": [
+      "jim"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-59-gair-allie",
+    "number": 59,
+    "suffix": null,
+    "player": "Gair Allie",
+    "lastName": "allie",
+    "names": [
+      "gair"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-60-dean-stone",
+    "number": 60,
+    "suffix": null,
+    "player": "Dean Stone",
+    "lastName": "stone",
+    "names": [
+      "dean"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-61-spook-jacobs",
+    "number": 61,
+    "suffix": null,
+    "player": "Spook Jacobs",
+    "lastName": "jacobs",
+    "names": [
+      "spook",
+      "forrest"
+    ],
+    "team": "Kansas City Athletics",
+    "note": "Also listed as Forrest Jacobs.",
+    "disputed": false
+  },
+  {
+    "id": "1955-62-thornton-kipper",
+    "number": 62,
+    "suffix": null,
+    "player": "Thornton Kipper",
+    "lastName": "kipper",
+    "names": [
+      "thornton"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-63-joe-collins",
+    "number": 63,
+    "suffix": null,
+    "player": "Joe Collins",
+    "lastName": "collins",
+    "names": [
+      "joe"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-64-gus-triandos",
+    "number": 64,
+    "suffix": null,
+    "player": "Gus Triandos",
+    "lastName": "triandos",
+    "names": [
+      "gus"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-65-ray-boone",
+    "number": 65,
+    "suffix": null,
+    "player": "Ray Boone",
+    "lastName": "boone",
+    "names": [
+      "ray"
+    ],
+    "team": "Detroit Tigers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-66-ron-jackson",
+    "number": 66,
+    "suffix": null,
+    "player": "Ron Jackson",
+    "lastName": "jackson",
+    "names": [
+      "ron"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-67-wally-moon",
+    "number": 67,
+    "suffix": null,
+    "player": "Wally Moon",
+    "lastName": "moon",
+    "names": [
+      "wally"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-68-jim-davis",
+    "number": 68,
+    "suffix": null,
+    "player": "Jim Davis",
+    "lastName": "davis",
+    "names": [
+      "jim"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-69-ed-bailey",
+    "number": 69,
+    "suffix": null,
+    "player": "Ed Bailey",
+    "lastName": "bailey",
+    "names": [
+      "ed"
+    ],
+    "team": "Cincinnati Redlegs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-70-al-rosen",
+    "number": 70,
+    "suffix": null,
+    "player": "Al Rosen",
+    "lastName": "rosen",
+    "names": [
+      "al"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-71-ruben-gomez",
+    "number": 71,
+    "suffix": null,
+    "player": "Ruben Gomez",
+    "lastName": "gomez",
+    "names": [
+      "ruben"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-72-karl-olson",
+    "number": 72,
+    "suffix": null,
+    "player": "Karl Olson",
+    "lastName": "olson",
+    "names": [
+      "karl"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-73-jack-shepard",
+    "number": 73,
+    "suffix": null,
+    "player": "Jack Shepard",
+    "lastName": "shepard",
+    "names": [
+      "jack"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-74-bob-borkowski",
+    "number": 74,
+    "suffix": null,
+    "player": "Bob Borkowski",
+    "lastName": "borkowski",
+    "names": [
+      "bob"
+    ],
+    "team": "Cincinnati Redlegs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-75-sandy-amoros",
+    "number": 75,
+    "suffix": null,
+    "player": "Sandy Amoros",
+    "lastName": "amoros",
+    "names": [
+      "sandy"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-76-howie-pollet",
+    "number": 76,
+    "suffix": null,
+    "player": "Howie Pollet",
+    "lastName": "pollet",
+    "names": [
+      "howie"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-77-arnie-portocarrero",
+    "number": 77,
+    "suffix": null,
+    "player": "Arnie Portocarrero",
+    "lastName": "portocarrero",
+    "names": [
+      "arnie"
+    ],
+    "team": "Kansas City Athletics",
+    "note": "Arnold Portocarrero on Card",
+    "disputed": false
+  },
+  {
+    "id": "1955-78-gordon-jones",
+    "number": 78,
+    "suffix": null,
+    "player": "Gordon Jones",
+    "lastName": "jones",
+    "names": [
+      "gordon"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-79-danny-schell",
+    "number": 79,
+    "suffix": null,
+    "player": "Danny Schell",
+    "lastName": "schell",
+    "names": [
+      "danny"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-80-bob-grim",
+    "number": 80,
+    "suffix": null,
+    "player": "Bob Grim",
+    "lastName": "grim",
+    "names": [
+      "bob"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-81-gene-conley",
+    "number": 81,
+    "suffix": null,
+    "player": "Gene Conley",
+    "lastName": "conley",
+    "names": [
+      "gene"
+    ],
+    "team": "Milwaukee Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-82-chuck-harmon",
+    "number": 82,
+    "suffix": null,
+    "player": "Chuck Harmon",
+    "lastName": "harmon",
+    "names": [
+      "chuck"
+    ],
+    "team": "Cincinnati Redlegs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-83-tom-brewer",
+    "number": 83,
+    "suffix": null,
+    "player": "Tom Brewer",
+    "lastName": "brewer",
+    "names": [
+      "tom"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-84-camilo-pascual",
+    "number": 84,
+    "suffix": null,
+    "player": "Camilo Pascual",
+    "lastName": "pascual",
+    "names": [
+      "camilo"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-85-don-mossi",
+    "number": 85,
+    "suffix": null,
+    "player": "Don Mossi",
+    "lastName": "mossi",
+    "names": [
+      "don"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-86-bill-wilson",
+    "number": 86,
+    "suffix": null,
+    "player": "Bill Wilson",
+    "lastName": "wilson",
+    "names": [
+      "bill"
+    ],
+    "team": "Kansas City Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-87-frank-house",
+    "number": 87,
+    "suffix": null,
+    "player": "Frank House",
+    "lastName": "house",
+    "names": [
+      "frank"
+    ],
+    "team": "Detroit Tigers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-88-bob-skinner",
+    "number": 88,
+    "suffix": null,
+    "player": "Bob Skinner",
+    "lastName": "skinner",
+    "names": [
+      "bob"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-89-joe-frazier",
+    "number": 89,
+    "suffix": null,
+    "player": "Joe Frazier",
+    "lastName": "frazier",
+    "names": [
+      "joe"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-90-karl-spooner",
+    "number": 90,
+    "suffix": null,
+    "player": "Karl Spooner",
+    "lastName": "spooner",
+    "names": [
+      "karl"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-91-milt-bolling",
+    "number": 91,
+    "suffix": null,
+    "player": "Milt Bolling",
+    "lastName": "bolling",
+    "names": [
+      "milt"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-92-don-zimmer",
+    "number": 92,
+    "suffix": null,
+    "player": "Don Zimmer",
+    "lastName": "zimmer",
+    "names": [
+      "don"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-93-steve-bilko",
+    "number": 93,
+    "suffix": null,
+    "player": "Steve Bilko",
+    "lastName": "bilko",
+    "names": [
+      "steve"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-94-reno-bertoia",
+    "number": 94,
+    "suffix": null,
+    "player": "Reno Bertoia",
+    "lastName": "bertoia",
+    "names": [
+      "reno"
+    ],
+    "team": "Detroit Tigers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-95-preston-ward",
+    "number": 95,
+    "suffix": null,
+    "player": "Preston Ward",
+    "lastName": "ward",
+    "names": [
+      "preston"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-96-charlie-bishop",
+    "number": 96,
+    "suffix": null,
+    "player": "Charlie Bishop",
+    "lastName": "bishop",
+    "names": [
+      "charlie"
+    ],
+    "team": "Kansas City Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-97-carlos-paula",
+    "number": 97,
+    "suffix": null,
+    "player": "Carlos Paula",
+    "lastName": "paula",
+    "names": [
+      "carlos"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-98-johnny-riddle",
+    "number": 98,
+    "suffix": null,
+    "player": "Johnny Riddle",
+    "lastName": "riddle",
+    "names": [
+      "johnny",
+      "john"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": "Also listed as John Riddle.",
+    "disputed": false
+  },
+  {
+    "id": "1955-99-frank-leja",
+    "number": 99,
+    "suffix": null,
+    "player": "Frank Leja",
+    "lastName": "leja",
+    "names": [
+      "frank"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-100-monte-irvin",
+    "number": 100,
+    "suffix": null,
+    "player": "Monte Irvin",
+    "lastName": "irvin",
+    "names": [
+      "monte"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-101-johnny-gray",
+    "number": 101,
+    "suffix": null,
+    "player": "Johnny Gray",
+    "lastName": "gray",
+    "names": [
+      "johnny"
+    ],
+    "team": "Kansas City Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-102-wally-westlake",
+    "number": 102,
+    "suffix": null,
+    "player": "Wally Westlake",
+    "lastName": "westlake",
+    "names": [
+      "wally"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-103-charlie-white",
+    "number": 103,
+    "suffix": null,
+    "player": "Charlie White",
+    "lastName": "white",
+    "names": [
+      "charlie",
+      "chuck"
+    ],
+    "team": "Milwaukee Braves",
+    "note": "Also listed as Chuck White.",
+    "disputed": false
+  },
+  {
+    "id": "1955-104-jack-harshman",
+    "number": 104,
+    "suffix": null,
+    "player": "Jack Harshman",
+    "lastName": "harshman",
+    "names": [
+      "jack"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-105-chuck-diering",
+    "number": 105,
+    "suffix": null,
+    "player": "Chuck Diering",
+    "lastName": "diering",
+    "names": [
+      "chuck"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-106-frank-sullivan",
+    "number": 106,
+    "suffix": null,
+    "player": "Frank Sullivan",
+    "lastName": "sullivan",
+    "names": [
+      "frank"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-107-curt-roberts",
+    "number": 107,
+    "suffix": null,
+    "player": "Curt Roberts",
+    "lastName": "roberts",
+    "names": [
+      "curt"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-108-rube-walker",
+    "number": 108,
+    "suffix": null,
+    "player": "Rube Walker",
+    "lastName": "walker",
+    "names": [
+      "rube"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-109-ed-lopat",
+    "number": 109,
+    "suffix": null,
+    "player": "Ed Lopat",
+    "lastName": "lopat",
+    "names": [
+      "ed",
+      "eddie"
+    ],
+    "team": "New York Yankees",
+    "note": "Also listed as Eddie Lopat.",
+    "disputed": false
+  },
+  {
+    "id": "1955-110-gus-zernial",
+    "number": 110,
+    "suffix": null,
+    "player": "Gus Zernial",
+    "lastName": "zernial",
+    "names": [
+      "gus"
+    ],
+    "team": "Kansas City Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-111-bob-milliken",
+    "number": 111,
+    "suffix": null,
+    "player": "Bob Milliken",
+    "lastName": "milliken",
+    "names": [
+      "bob"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-112-nellie-king",
+    "number": 112,
+    "suffix": null,
+    "player": "Nellie King",
+    "lastName": "king",
+    "names": [
+      "nellie",
+      "nelson"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": "Nelson King on Card Also listed as Nelson King.",
+    "disputed": false
+  },
+  {
+    "id": "1955-113-harry-brecheen",
+    "number": 113,
+    "suffix": null,
+    "player": "Harry Brecheen",
+    "lastName": "brecheen",
+    "names": [
+      "harry"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-114-lou-ortiz",
+    "number": 114,
+    "suffix": null,
+    "player": "Lou Ortiz",
+    "lastName": "ortiz",
+    "names": [
+      "lou",
+      "louis"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": "Also listed as Louis Ortiz.",
+    "disputed": false
+  },
+  {
+    "id": "1955-115-ellis-kinder",
+    "number": 115,
+    "suffix": null,
+    "player": "Ellis Kinder",
+    "lastName": "kinder",
+    "names": [
+      "ellis"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-116-tom-hurd",
+    "number": 116,
+    "suffix": null,
+    "player": "Tom Hurd",
+    "lastName": "hurd",
+    "names": [
+      "tom"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-117-mel-roach",
+    "number": 117,
+    "suffix": null,
+    "player": "Mel Roach",
+    "lastName": "roach",
+    "names": [
+      "mel"
+    ],
+    "team": "Milwaukee Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-118-bob-purkey",
+    "number": 118,
+    "suffix": null,
+    "player": "Bob Purkey",
+    "lastName": "purkey",
+    "names": [
+      "bob"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-119-bob-lennon",
+    "number": 119,
+    "suffix": null,
+    "player": "Bob Lennon",
+    "lastName": "lennon",
+    "names": [
+      "bob"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-120-ted-kluszewski",
+    "number": 120,
+    "suffix": null,
+    "player": "Ted Kluszewski",
+    "lastName": "kluszewski",
+    "names": [
+      "ted"
+    ],
+    "team": "Cincinnati Redlegs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-121-bill-renna",
+    "number": 121,
+    "suffix": null,
+    "player": "Bill Renna",
+    "lastName": "renna",
+    "names": [
+      "bill"
+    ],
+    "team": "Kansas City Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-122-carl-sawatski",
+    "number": 122,
+    "suffix": null,
+    "player": "Carl Sawatski",
+    "lastName": "sawatski",
+    "names": [
+      "carl"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "koufax-123",
+    "number": 123,
+    "suffix": null,
+    "player": "Sandy Koufax",
+    "lastName": "koufax",
+    "names": [
+      "sandy",
+      "sanford"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "killebrew-124",
+    "number": 124,
+    "suffix": null,
+    "player": "Harmon Killebrew",
+    "lastName": "killebrew",
+    "names": [
+      "harmon"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-125-ken-boyer",
+    "number": 125,
+    "suffix": null,
+    "player": "Ken Boyer",
+    "lastName": "boyer",
+    "names": [
+      "ken"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-126-dick-hall",
+    "number": 126,
+    "suffix": null,
+    "player": "Dick Hall",
+    "lastName": "hall",
+    "names": [
+      "dick"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-127-dale-long",
+    "number": 127,
+    "suffix": null,
+    "player": "Dale Long",
+    "lastName": "long",
+    "names": [
+      "dale"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-128-ted-lepcio",
+    "number": 128,
+    "suffix": null,
+    "player": "Ted Lepcio",
+    "lastName": "lepcio",
+    "names": [
+      "ted"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-129-elvin-tappe",
+    "number": 129,
+    "suffix": null,
+    "player": "Elvin Tappe",
+    "lastName": "tappe",
+    "names": [
+      "elvin"
+    ],
+    "team": "Chicago Cubs",
+    "note": "Elvin Tappe on Card",
+    "disputed": false
+  },
+  {
+    "id": "1955-130-mayo-smith",
+    "number": 130,
+    "suffix": null,
+    "player": "Mayo Smith",
+    "lastName": "smith",
+    "names": [
+      "mayo"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-131-grady-hatton",
+    "number": 131,
+    "suffix": null,
+    "player": "Grady Hatton",
+    "lastName": "hatton",
+    "names": [
+      "grady"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-132-bob-trice",
+    "number": 132,
+    "suffix": null,
+    "player": "Bob Trice",
+    "lastName": "trice",
+    "names": [
+      "bob"
+    ],
+    "team": "Kansas City Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-133-dave-hoskins",
+    "number": 133,
+    "suffix": null,
+    "player": "Dave Hoskins",
+    "lastName": "hoskins",
+    "names": [
+      "dave"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-134-joey-jay",
+    "number": 134,
+    "suffix": null,
+    "player": "Joey Jay",
+    "lastName": "jay",
+    "names": [
+      "joey"
+    ],
+    "team": "Milwaukee Braves",
+    "note": "Joe Jay on Card",
+    "disputed": false
+  },
+  {
+    "id": "1955-135-johnny-o-brien",
+    "number": 135,
+    "suffix": null,
+    "player": "Johnny O'Brien",
+    "lastName": "brien",
+    "names": [
+      "johnny"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-136-bunky-stewart",
+    "number": 136,
+    "suffix": null,
+    "player": "Bunky Stewart",
+    "lastName": "stewart",
+    "names": [
+      "bunky",
+      "veston"
+    ],
+    "team": "Washington Senators",
+    "note": "Also listed as Veston Stewart.",
+    "disputed": false
+  },
+  {
+    "id": "1955-137-harry-elliott",
+    "number": 137,
+    "suffix": null,
+    "player": "Harry Elliott",
+    "lastName": "elliott",
+    "names": [
+      "harry"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-138-ray-herbert",
+    "number": 138,
+    "suffix": null,
+    "player": "Ray Herbert",
+    "lastName": "herbert",
+    "names": [
+      "ray"
+    ],
+    "team": "Detroit Tigers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-139-steve-kraly",
+    "number": 139,
+    "suffix": null,
+    "player": "Steve Kraly",
+    "lastName": "kraly",
+    "names": [
+      "steve"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-140-mel-parnell",
+    "number": 140,
+    "suffix": null,
+    "player": "Mel Parnell",
+    "lastName": "parnell",
+    "names": [
+      "mel"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-141-tom-wright",
+    "number": 141,
+    "suffix": null,
+    "player": "Tom Wright",
+    "lastName": "wright",
+    "names": [
+      "tom"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-142-jerry-lynch",
+    "number": 142,
+    "suffix": null,
+    "player": "Jerry Lynch",
+    "lastName": "lynch",
+    "names": [
+      "jerry"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-143-dick-schofield",
+    "number": 143,
+    "suffix": null,
+    "player": "Dick Schofield",
+    "lastName": "schofield",
+    "names": [
+      "dick",
+      "john"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": "Also listed as John Schofield.",
+    "disputed": false
+  },
+  {
+    "id": "1955-144-joey-amalfitano",
+    "number": 144,
+    "suffix": null,
+    "player": "Joey Amalfitano",
+    "lastName": "amalfitano",
+    "names": [
+      "joey",
+      "joe"
+    ],
+    "team": "New York Giants",
+    "note": "Joe Amalfitano on Card Also listed as Joe Amalfitano.",
+    "disputed": false
+  },
+  {
+    "id": "1955-145-elmer-valo",
+    "number": 145,
+    "suffix": null,
+    "player": "Elmer Valo",
+    "lastName": "valo",
+    "names": [
+      "elmer"
+    ],
+    "team": "Kansas City Athletics",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-146-dick-donovan",
+    "number": 146,
+    "suffix": null,
+    "player": "Dick Donovan",
+    "lastName": "donovan",
+    "names": [
+      "dick"
+    ],
+    "team": "Chicago White Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-147-laurin-pepper",
+    "number": 147,
+    "suffix": null,
+    "player": "Laurin Pepper",
+    "lastName": "pepper",
+    "names": [
+      "laurin",
+      "hugh"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": "Also listed as Hugh Pepper.",
+    "disputed": false
+  },
+  {
+    "id": "1955-148-hal-brown",
+    "number": 148,
+    "suffix": null,
+    "player": "Hal Brown",
+    "lastName": "brown",
+    "names": [
+      "hal",
+      "skinny"
+    ],
+    "team": "Boston Red Sox",
+    "note": "Also listed as Skinny Brown.",
+    "disputed": false
+  },
+  {
+    "id": "1955-149-ray-crone",
+    "number": 149,
+    "suffix": null,
+    "player": "Ray Crone",
+    "lastName": "crone",
+    "names": [
+      "ray"
+    ],
+    "team": "Milwaukee Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-150-pinky-higgins",
+    "number": 150,
+    "suffix": null,
+    "player": "Pinky Higgins",
+    "lastName": "higgins",
+    "names": [
+      "pinky",
+      "mike"
+    ],
+    "team": "Boston Red Sox",
+    "note": "Mike Higgins on Card Also listed as Mike Higgins.",
+    "disputed": false
+  },
+  {
+    "id": "1955-151-red-kress",
+    "number": 151,
+    "suffix": null,
+    "player": "Red Kress",
+    "lastName": "kress",
+    "names": [
+      "red",
+      "ralph"
+    ],
+    "team": "Cleveland Indians",
+    "note": "Also listed as Ralph Kress.",
+    "disputed": false
+  },
+  {
+    "id": "1955-152-harry-agganis",
+    "number": 152,
+    "suffix": null,
+    "player": "Harry Agganis",
+    "lastName": "agganis",
+    "names": [
+      "harry"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-153-bud-podbielan",
+    "number": 153,
+    "suffix": null,
+    "player": "Bud Podbielan",
+    "lastName": "podbielan",
+    "names": [
+      "bud"
+    ],
+    "team": "Cincinnati Redlegs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-154-willie-miranda",
+    "number": 154,
+    "suffix": null,
+    "player": "Willie Miranda",
+    "lastName": "miranda",
+    "names": [
+      "willie",
+      "willy"
+    ],
+    "team": "Baltimore Orioles",
+    "note": "Also listed as Willy Miranda.",
+    "disputed": false
+  },
+  {
+    "id": "1955-155-eddie-mathews",
+    "number": 155,
+    "suffix": null,
+    "player": "Eddie Mathews",
+    "lastName": "mathews",
+    "names": [
+      "eddie"
+    ],
+    "team": "Milwaukee Braves",
+    "note": "Ed Mathews on Card",
+    "disputed": false
+  },
+  {
+    "id": "1955-156-joe-black",
+    "number": 156,
+    "suffix": null,
+    "player": "Joe Black",
+    "lastName": "black",
+    "names": [
+      "joe"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-157-bob-miller",
+    "number": 157,
+    "suffix": null,
+    "player": "Bob Miller",
+    "lastName": "miller",
+    "names": [
+      "bob"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-158-tom-carroll",
+    "number": 158,
+    "suffix": null,
+    "player": "Tom Carroll",
+    "lastName": "carroll",
+    "names": [
+      "tom",
+      "tommy"
+    ],
+    "team": "New York Yankees",
+    "note": "Also listed as Tommy Carroll.",
+    "disputed": false
+  },
+  {
+    "id": "1955-159-johnny-schmitz",
+    "number": 159,
+    "suffix": null,
+    "player": "Johnny Schmitz",
+    "lastName": "schmitz",
+    "names": [
+      "johnny"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-160-ray-narleski",
+    "number": 160,
+    "suffix": null,
+    "player": "Ray Narleski",
+    "lastName": "narleski",
+    "names": [
+      "ray"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-161-chuck-tanner",
+    "number": 161,
+    "suffix": null,
+    "player": "Chuck Tanner",
+    "lastName": "tanner",
+    "names": [
+      "chuck"
+    ],
+    "team": "Milwaukee Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-162-joe-coleman",
+    "number": 162,
+    "suffix": null,
+    "player": "Joe Coleman",
+    "lastName": "coleman",
+    "names": [
+      "joe"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-163-faye-throneberry",
+    "number": 163,
+    "suffix": null,
+    "player": "Faye Throneberry",
+    "lastName": "throneberry",
+    "names": [
+      "faye"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "clemente-164",
+    "number": 164,
+    "suffix": null,
+    "player": "Roberto Clemente",
+    "lastName": "clemente",
+    "names": [
+      "roberto"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-165-don-johnson",
+    "number": 165,
+    "suffix": null,
+    "player": "Don Johnson",
+    "lastName": "johnson",
+    "names": [
+      "don"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-166-hank-bauer",
+    "number": 166,
+    "suffix": null,
+    "player": "Hank Bauer",
+    "lastName": "bauer",
+    "names": [
+      "hank"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-167-tom-casagrande",
+    "number": 167,
+    "suffix": null,
+    "player": "Tom Casagrande",
+    "lastName": "casagrande",
+    "names": [
+      "tom"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-168-duane-pillette",
+    "number": 168,
+    "suffix": null,
+    "player": "Duane Pillette",
+    "lastName": "pillette",
+    "names": [
+      "duane"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-169-bob-oldis",
+    "number": 169,
+    "suffix": null,
+    "player": "Bob Oldis",
+    "lastName": "oldis",
+    "names": [
+      "bob"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-170-jim-pearce",
+    "number": 170,
+    "suffix": null,
+    "player": "Jim Pearce",
+    "lastName": "pearce",
+    "names": [
+      "jim"
+    ],
+    "team": "Cincinnati Redlegs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-171-dick-brodowski",
+    "number": 171,
+    "suffix": null,
+    "player": "Dick Brodowski",
+    "lastName": "brodowski",
+    "names": [
+      "dick"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-172-frank-baumholtz",
+    "number": 172,
+    "suffix": null,
+    "player": "Frank Baumholtz",
+    "lastName": "baumholtz",
+    "names": [
+      "frank"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-173-bob-kline",
+    "number": 173,
+    "suffix": null,
+    "player": "Bob Kline",
+    "lastName": "kline",
+    "names": [
+      "bob"
+    ],
+    "team": "Washington Senators",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-174-rudy-minarcin",
+    "number": 174,
+    "suffix": null,
+    "player": "Rudy Minarcin",
+    "lastName": "minarcin",
+    "names": [
+      "rudy"
+    ],
+    "team": "Cincinnati Redlegs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-176-norm-zauchin",
+    "number": 176,
+    "suffix": null,
+    "player": "Norm Zauchin",
+    "lastName": "zauchin",
+    "names": [
+      "norm"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-177-jim-robertson",
+    "number": 177,
+    "suffix": null,
+    "player": "Jim Robertson",
+    "lastName": "robertson",
+    "names": [
+      "jim",
+      "al"
+    ],
+    "team": "Kansas City Athletics",
+    "note": "Also listed as Al Robertson.",
+    "disputed": false
+  },
+  {
+    "id": "1955-178-bobby-adams",
+    "number": 178,
+    "suffix": null,
+    "player": "Bobby Adams",
+    "lastName": "adams",
+    "names": [
+      "bobby"
+    ],
+    "team": "Cincinnati Redlegs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-179-jim-bolger",
+    "number": 179,
+    "suffix": null,
+    "player": "Jim Bolger",
+    "lastName": "bolger",
+    "names": [
+      "jim"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-180-clem-labine",
+    "number": 180,
+    "suffix": null,
+    "player": "Clem Labine",
+    "lastName": "labine",
+    "names": [
+      "clem"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-181-roy-mcmillan",
+    "number": 181,
+    "suffix": null,
+    "player": "Roy McMillan",
+    "lastName": "mcmillan",
+    "names": [
+      "roy"
+    ],
+    "team": "Cincinnati Redlegs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-182-humberto-robinson",
+    "number": 182,
+    "suffix": null,
+    "player": "Humberto Robinson",
+    "lastName": "robinson",
+    "names": [
+      "humberto"
+    ],
+    "team": "Milwaukee Braves",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-183-tony-jacobs",
+    "number": 183,
+    "suffix": null,
+    "player": "Tony Jacobs",
+    "lastName": "jacobs",
+    "names": [
+      "tony",
+      "anthony"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": "Also listed as Anthony Jacobs.",
+    "disputed": false
+  },
+  {
+    "id": "1955-184-harry-perkowski",
+    "number": 184,
+    "suffix": null,
+    "player": "Harry Perkowski",
+    "lastName": "perkowski",
+    "names": [
+      "harry"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-185-don-ferrarese",
+    "number": 185,
+    "suffix": null,
+    "player": "Don Ferrarese",
+    "lastName": "ferrarese",
+    "names": [
+      "don"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-187-gil-hodges",
+    "number": 187,
+    "suffix": null,
+    "player": "Gil Hodges",
+    "lastName": "hodges",
+    "names": [
+      "gil"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-188-charlie-silvera",
+    "number": 188,
+    "suffix": null,
+    "player": "Charlie Silvera",
+    "lastName": "silvera",
+    "names": [
+      "charlie"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-189-phil-rizzuto",
+    "number": 189,
+    "suffix": null,
+    "player": "Phil Rizzuto",
+    "lastName": "rizzuto",
+    "names": [
+      "phil"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-190-gene-woodling",
+    "number": 190,
+    "suffix": null,
+    "player": "Gene Woodling",
+    "lastName": "woodling",
+    "names": [
+      "gene"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-191-eddie-stanky",
+    "number": 191,
+    "suffix": null,
+    "player": "Eddie Stanky",
+    "lastName": "stanky",
+    "names": [
+      "eddie"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": "Ed Stanky on Card",
+    "disputed": false
+  },
+  {
+    "id": "1955-192-jim-delsing",
+    "number": 192,
+    "suffix": null,
+    "player": "Jim Delsing",
+    "lastName": "delsing",
+    "names": [
+      "jim"
+    ],
+    "team": "Detroit Tigers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-193-johnny-sain",
+    "number": 193,
+    "suffix": null,
+    "player": "Johnny Sain",
+    "lastName": "sain",
+    "names": [
+      "johnny"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-194-willie-mays",
+    "number": 194,
+    "suffix": null,
+    "player": "Willie Mays",
+    "lastName": "mays",
+    "names": [
+      "willie"
+    ],
+    "team": "New York Giants",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-195-ed-roebuck",
+    "number": 195,
+    "suffix": null,
+    "player": "Ed Roebuck",
+    "lastName": "roebuck",
+    "names": [
+      "ed"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-196-gale-wade",
+    "number": 196,
+    "suffix": null,
+    "player": "Gale Wade",
+    "lastName": "wade",
+    "names": [
+      "gale"
+    ],
+    "team": "Chicago Cubs",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-197-al-smith",
+    "number": 197,
+    "suffix": null,
+    "player": "Al Smith",
+    "lastName": "smith",
+    "names": [
+      "al"
+    ],
+    "team": "Cleveland Indians",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-198-yogi-berra",
+    "number": 198,
+    "suffix": null,
+    "player": "Yogi Berra",
+    "lastName": "berra",
+    "names": [
+      "yogi"
+    ],
+    "team": "New York Yankees",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-199-bert-hamric",
+    "number": 199,
+    "suffix": null,
+    "player": "Bert Hamric",
+    "lastName": "hamric",
+    "names": [
+      "bert"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-200-jackie-jensen",
+    "number": 200,
+    "suffix": null,
+    "player": "Jackie Jensen",
+    "lastName": "jensen",
+    "names": [
+      "jackie"
+    ],
+    "team": "Boston Red Sox",
+    "note": "Jack Jensen on Card",
+    "disputed": false
+  },
+  {
+    "id": "1955-201-sherm-lollar",
+    "number": 201,
+    "suffix": null,
+    "player": "Sherm Lollar",
+    "lastName": "lollar",
+    "names": [
+      "sherm",
+      "sherman"
+    ],
+    "team": "Chicago White Sox",
+    "note": "Also listed as Sherman Lollar.",
+    "disputed": false
+  },
+  {
+    "id": "1955-202-jim-owens",
+    "number": 202,
+    "suffix": null,
+    "player": "Jim Owens",
+    "lastName": "owens",
+    "names": [
+      "jim"
+    ],
+    "team": "Philadelphia Phillies",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-204-frank-smith",
+    "number": 204,
+    "suffix": null,
+    "player": "Frank Smith",
+    "lastName": "smith",
+    "names": [
+      "frank"
+    ],
+    "team": "St. Louis Cardinals",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-205-gene-freese",
+    "number": 205,
+    "suffix": null,
+    "player": "Gene Freese",
+    "lastName": "freese",
+    "names": [
+      "gene"
+    ],
+    "team": "Pittsburgh Pirates",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-206-pete-daley",
+    "number": 206,
+    "suffix": null,
+    "player": "Pete Daley",
+    "lastName": "daley",
+    "names": [
+      "pete"
+    ],
+    "team": "Boston Red Sox",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "1955-207-billy-consolo",
+    "number": 207,
+    "suffix": null,
+    "player": "Billy Consolo",
+    "lastName": "consolo",
+    "names": [
+      "billy"
+    ],
+    "team": "Boston Red Sox",
+    "note": "Bill Consolo on Card",
+    "disputed": false
+  },
+  {
+    "id": "1955-208-ray-moore",
+    "number": 208,
+    "suffix": null,
+    "player": "Ray Moore",
+    "lastName": "moore",
+    "names": [
+      "ray"
+    ],
+    "team": "Baltimore Orioles",
+    "note": null,
+    "disputed": false
+  },
+  {
+    "id": "snider-210",
+    "number": 210,
+    "suffix": null,
+    "player": "Duke Snider",
+    "lastName": "snider",
+    "names": [
+      "duke",
+      "edwin"
+    ],
+    "team": "Brooklyn Dodgers",
+    "note": null,
+    "disputed": false
+  }
+]

@@ -4,7 +4,7 @@ Set Closer is a small Next.js app for the cards you still need from one or more 
 
 Set Closer is built with Grok. Each listing has an **Ask Grok** button that writes a sentence or two on whether that price looks good next to the other listings already on the card.
 
-The repo ships with two sample sets, **1952 Topps** (Pafko, Mays, Mantle, Robinson, Mathews) and **1955 Topps** (Koufax, Killebrew, Clemente, Aaron, Snider). On the Collections tab, use **Add a set**, **Edit**, **Add card**, and **Delete** to build the sets you are closing. Those changes stay in this browser. `config/watchlist.ts` is only the starting sample.
+The repo ships with full checklists for **1952 Topps** (407 cards), **1955 Topps** (206 cards, numbered through 210), and **1933 Goudey** (240 numbers, 241 entries because card 6 has two backs). Check a card when you have it. Cards you do not have are the want list, and a pull searches those first, up to 40. The **Wishlist** tab is for single cards from any year or set. Add a set, edit, add a card, and delete still work. Those changes stay in this browser.
 
 ![Set Closer in mock mode. The Collections, 1952 Topps, and 1955 Topps tabs sit under the title, and the 1952 tab shows example listings.](docs/mock-mode.png)
 
@@ -16,7 +16,7 @@ The repo ships with two sample sets, **1952 Topps** (Pafko, Mays, Mantle, Robins
 4. `npm run dev`
 5. Open the localhost URL the dev server prints
 
-`npm test` runs the matcher, pricing, adapter, rate-limit, and Grok-note checks. `npm run lint` runs ESLint.
+`npm test` runs the matcher, checklist, inventory, pricing, adapter, rate-limit, and Grok-note checks. `npm run typecheck` is `tsc --noEmit`. `npm run lint` runs ESLint.
 
 Use your own marketplace and Grok keys. Keys stay on the server. Never prefix one with `NEXT_PUBLIC_`. Do not commit `.env.local`.
 
@@ -41,6 +41,22 @@ Also set a monthly spending limit in the [xAI console](https://console.x.ai/). T
 With `USE_MOCK=1`, or with no `XAI_API_KEY`, the button still works. The note is a fixed comparison of the prices on the card, labeled **Mock Grok note**, and Grok is not called.
 
 ![A mock Grok note under the sample Andy Pafko listing. The note is labeled as an example and Grok was not called.](docs/grok-note.png)
+
+## Checklists, inventory, and value
+
+Each built-in card is a number, a player, a team where a source named one, and a short note for a known variation. The lists are static files in `data/checklists`. Nothing is downloaded from a checklist site while the app is running.
+
+The numbers were compared across public collector pages. Where those pages name different players, the card is marked **Sources disagree** and the note says who listed whom. Where they only spell one name differently, the note records the spelling and the card uses the spelling shared by more than one source. A blog that calls 1952 Topps #2 Monte Irvin disagrees with these sources, which list Pete Runnels (Monte Irvin is #26).
+
+| Set | Cards | Sources |
+| --- | --- | --- |
+| 1952 Topps | 407 | [T206Cards](https://t206cards.com/checklists/1952-topps/), [Baseball Almanac](https://www.baseball-almanac.com/baseball_cards/baseball_cards_oneset.php?s=1952top01), [Baseball Cardpedia](https://baseballcardpedia.com/index.php/1952_Topps), [Cardsmiths Breaks](https://cardsmithsbreaks.com/full-checklist/1952-topps-baseball/), [TCDB](https://www.tcdb.com/Checklist.cfm/sid/26/1952-Topps) |
+| 1955 Topps | 206 | [T206Cards](https://t206cards.com/checklists/1955-topps/), [Baseball Almanac](https://www.baseball-almanac.com/baseball_cards/baseball_cards_oneset.php?s=1955top01), [Baseball Cardpedia](https://baseballcardpedia.com/index.php/1955_Topps), [Cardsmiths Breaks](https://cardsmithsbreaks.com/full-checklist/1955-topps-baseball/), [TCDB](https://www.tcdb.com/Checklist.cfm/sid/36/1955-Topps) |
+| 1933 Goudey | 241 entries | [T206Cards](https://t206cards.com/checklists/1933-goudey/), [Baseball Almanac](https://www.baseball-almanac.com/baseball_cards/baseball_cards_oneset.php?s=1933gou01), [Baseball Cardpedia](https://baseballcardpedia.com/index.php/1933_Goudey), [TCDB](https://www.tcdb.com/Checklist.cfm/sid/7/1933-Goudey-R319) |
+
+**View on Beckett** on a set tab is an ordinary outbound link. Beckett's terms forbid copying their checklists, so this app does not read Beckett. See [Beckett's terms](https://www.beckett.com/eu/tos).
+
+**My value** is a number you type, for example a price you looked up yourself. **Live ask** is the cheapest unflagged PSA total in the current pull (price or bid, plus shipping when the listing has it). The owned totals on the set tab add those up separately. Live asks are not sold prices, not averages, and not a complete inventory price: a pull includes at most 40 cards, wants first. Cards that were not in the pull are left out of the live total.
 
 ## Your sets
 
