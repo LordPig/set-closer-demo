@@ -26,7 +26,16 @@ export function isLoopbackAddress(address: string | null | undefined): boolean {
 export function isLocalRequestHost(request: Request): boolean {
   try {
     const host = new URL(request.url).hostname.toLowerCase().replace(/^\[|\]$/g, "");
-    return host === "localhost" || host === "127.0.0.1" || host === "::1";
+    // `next start` and `next dev` listen on every interface by default and put
+    // that bind address, 0.0.0.0 or ::, in the request URL. It is not the
+    // caller's Host header. A remote socket is still rejected below.
+    return (
+      host === "localhost" ||
+      host === "127.0.0.1" ||
+      host === "::1" ||
+      host === "0.0.0.0" ||
+      host === "::"
+    );
   } catch {
     return false;
   }

@@ -64,6 +64,9 @@ describe("key lock", () => {
     expect(decideAccess(request, "127.0.0.1")).toBe("local");
     expect(decideAccess(request, "::1")).toBe("local");
     expect(decideAccess(request, "::ffff:127.0.0.1")).toBe("local");
+    const wildcard = new Request("http://0.0.0.0:3000/api/search", { method: "POST" });
+    expect(decideAccess(wildcard, "::ffff:127.0.0.1")).toBe("local");
+    expect(decideAccess(wildcard, "203.0.113.10")).toBe("denied");
   });
 
   it("gives a remote request without a password mock listings and does not call eBay", async () => {

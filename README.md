@@ -22,7 +22,7 @@ Use your own marketplace and Grok keys. Keys stay on the server. Never prefix on
 
 ## Keeping your keys safe
 
-Live eBay and Grok run only when the TCP connection to this server comes from the same machine (`127.0.0.1` or `::1`) and the page was opened as localhost. `Host` and `X-Forwarded-For` are not enough to unlock the keys, because a caller can set those. Any other request gets the labeled example listings and the mock Grok note. The keys are not sent.
+Live eBay and Grok run only when the TCP connection to this server comes from the same machine (`127.0.0.1`, `::1`, or the IPv4-mapped form of those). `next dev` and `next start` listen on every interface by default and record that bind address (`0.0.0.0`) in the request URL; that still counts as local, because it is the server's own address, not a header the caller set. `Host` and `X-Forwarded-For` are not enough to unlock the keys, because a caller can set those. Any other socket gets the labeled example listings and the mock Grok note. The keys are not sent.
 
 `ACCESS_PASSWORD` is optional and empty by default. With it unset, remote browsers always stay on example data. Set it when you deliberately want a remote browser to use the keys. The page then shows a password prompt. A match sets an httpOnly cookie; you can also send the password in the `x-set-closer-password` header. The check compares a hash, so it does not stop at the first wrong character.
 

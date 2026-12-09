@@ -37,7 +37,7 @@ export const collections: Collection[] = [
       year: 1952,
       brand: "Topps",
       checklistMax: 407,
-      tagline: "Five iconic 1952 Topps cards. Edit config/watchlist.ts to track the cards you still need.",
+      tagline: "Five iconic 1952 Topps cards. Add, edit, or delete sets and cards on the Collections tab. Those changes stay in this browser.",
     },
     cards: [
       {
