@@ -100,4 +100,6 @@ export type SearchPayload = {
   message: string | null;
   sources: SourceStatus[];
   cards: CardResult[];
+  /** local and password may use keys. locked is example data only. */
+  access?: "local" | "password" | "locked";
 };

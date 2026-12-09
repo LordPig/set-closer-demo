@@ -9,7 +9,7 @@ import {
   type NoteListing,
 } from "@/lib/grok-note";
 
-const envKeys = ["USE_MOCK", "XAI_API_KEY", "XAI_MODEL"] as const;
+const envKeys = ["USE_MOCK", "XAI_API_KEY", "XAI_MODEL", "ACCESS_PASSWORD", "GROK_DAILY_LIMIT"] as const;
 const saved = Object.fromEntries(envKeys.map((key) => [key, process.env[key]]));
 
 afterEach(() => {
@@ -102,7 +102,7 @@ describe("POST /api/grok-note", () => {
       calls += 1;
       return new Response("nope", { status: 503 });
     };
-    const failed = await handleGrokNoteRequest(post(payload), { fetchImpl });
+    const failed = await handleGrokNoteRequest(post(payload), { fetchImpl, remoteAddress: "127.0.0.1" });
     expect(failed.status).toBe(200);
     expect(failed.body).toMatchObject({ mock: false, fallback: true });
     expect((failed.body as { note: string }).note.startsWith("Grok was not reached.")).toBe(true);
@@ -119,7 +119,7 @@ describe("POST /api/grok-note", () => {
         headers: { "Content-Type": "application/json" },
       });
     };
-    const recovered = await handleGrokNoteRequest(post(payload), { fetchImpl: fetchImplOk });
+    const recovered = await handleGrokNoteRequest(post(payload), { fetchImpl: fetchImplOk, remoteAddress: "127.0.0.1" });
     expect(recovered.body).toEqual({ note: "This total is the one to beat.", mock: false, fallback: false });
     expect(calls).toBe(2);
   });
@@ -135,10 +135,11 @@ describe("POST /api/grok-note", () => {
         status: 200,
       });
     };
-    const fallback = await handleGrokNoteRequest(post(payload), { fetchImpl });
+    const local = { fetchImpl, remoteAddress: "127.0.0.1" as const };
+    const fallback = await handleGrokNoteRequest(post(payload), local);
     expect(fallback.body).toMatchObject({ fallback: true, mock: false });
-    const live = await handleGrokNoteRequest(post(payload), { fetchImpl });
-    const again = await handleGrokNoteRequest(post(payload), { fetchImpl });
+    const live = await handleGrokNoteRequest(post(payload), local);
+    const again = await handleGrokNoteRequest(post(payload), local);
     expect(live.body).toEqual({ note: "Looks fair against the other copy.", mock: false, fallback: false });
     expect(again.body).toEqual(live.body);
     expect(calls).toBe(2);

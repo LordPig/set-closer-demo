@@ -3,6 +3,8 @@ import type { LiveListing, SetProfile, WatchCard } from "@/lib/types";
 export type SourceContext = {
   fetchImpl: typeof fetch;
   signal?: AbortSignal;
+  /** Set when this HTTP request is not allowed to spend marketplace keys. */
+  forceMock?: boolean;
 };
 
 /**

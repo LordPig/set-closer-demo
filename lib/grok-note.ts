@@ -1,3 +1,4 @@
+import { decideAccess } from "@/lib/access";
 import { formatMoney, roundCents } from "@/lib/format";
 import { createRateLimiter, enforceSearchRateLimit, SEARCH_WINDOW_MS, type RateLimiter } from "@/lib/rate-limit";
 import { isMockMode } from "@/lib/sources/types";
@@ -44,6 +45,7 @@ export type GrokNoteBody = {
   note: string;
   mock: boolean;
   fallback: boolean;
+  limitReached?: boolean;
 };
 
 type CacheEntry = { at: number; body: GrokNoteBody };
@@ -52,10 +54,36 @@ const cache = new Map<string, CacheEntry>();
 const noteClientLimiter = createRateLimiter({ limit: NOTE_CLIENT_LIMIT, windowMs: SEARCH_WINDOW_MS });
 const noteGlobalLimiter = createRateLimiter({ limit: NOTE_GLOBAL_LIMIT, windowMs: SEARCH_WINDOW_MS });
 
+/** In-memory count for this Node process. A restart clears it. UTC calendar day. */
+let grokDay = "";
+let grokCount = 0;
+
 export function resetGrokNotesForTests(): void {
   cache.clear();
   noteClientLimiter.reset();
   noteGlobalLimiter.reset();
+  grokDay = "";
+  grokCount = 0;
+}
+
+export function grokDailyLimit(): number {
+  const raw = process.env.GROK_DAILY_LIMIT?.trim() ?? "";
+  if (!raw) return 25;
+  const parsed = Number(raw);
+  if (!Number.isInteger(parsed) || parsed < 0 || parsed > 10_000) return 25;
+  return parsed;
+}
+
+/** True when this process may spend one more live note today. */
+export function takeGrokCredit(now: number): boolean {
+  const day = new Date(now).toISOString().slice(0, 10);
+  if (day !== grokDay) {
+    grokDay = day;
+    grokCount = 0;
+  }
+  if (grokCount >= grokDailyLimit()) return false;
+  grokCount += 1;
+  return true;
 }
 
 export function grokModel(): string {
@@ -123,6 +151,10 @@ export function mockGrokNote(card: NoteCard, listing: NoteListing, others: NoteL
 
 function fallbackNote(card: NoteCard, listing: NoteListing, others: NoteListing[]): string {
   return `Grok was not reached. ${priceComparison(card, listing, others)}`;
+}
+
+function dailyLimitNote(card: NoteCard, listing: NoteListing, others: NoteListing[]): string {
+  return `Daily Grok limit reached. ${priceComparison(card, listing, others)}`;
 }
 
 function shortText(value: unknown, max: number): string | null {
@@ -262,7 +294,12 @@ async function liveNote(
 
 export async function handleGrokNoteRequest(
   request: Request,
-  options: { fetchImpl?: typeof fetch; now?: () => number; limiters?: { client: RateLimiter; global: RateLimiter } } = {},
+  options: {
+    fetchImpl?: typeof fetch;
+    now?: () => number;
+    limiters?: { client: RateLimiter; global: RateLimiter };
+    remoteAddress?: string | null;
+  } = {},
 ): Promise<{ status: number; body: GrokNoteBody | { message: string }; headers?: Record<string, string> }> {
   const now = options.now ?? Date.now;
   let raw: unknown;
@@ -288,7 +325,14 @@ export async function handleGrokNoteRequest(
     others.push(peer);
   }
 
-  const mock = isMockMode() || !process.env.XAI_API_KEY?.trim();
+  const remoteAddress = "remoteAddress" in options ? (options.remoteAddress ?? null) : undefined;
+  const access = decideAccess(request, remoteAddress);
+  if (access === "rejected") {
+    return { status: 401, body: { message: "That password was not accepted." } };
+  }
+
+  const locked = access === "denied";
+  const mock = locked || isMockMode() || !process.env.XAI_API_KEY?.trim();
   const key = cacheKey(card, listing, others, mock);
   const cached = readCache(key, now());
   if (cached) return { status: 200, body: cached };
@@ -306,6 +350,13 @@ export async function handleGrokNoteRequest(
       status: 429,
       body: { message: "Too many Grok notes from this network. Wait a minute, then try again." },
       headers: { "Retry-After": String(decision.retryAfterSeconds) },
+    };
+  }
+
+  if (!takeGrokCredit(now())) {
+    return {
+      status: 200,
+      body: { note: dailyLimitNote(card, listing, others), mock: false, fallback: true, limitReached: true },
     };
   }
 

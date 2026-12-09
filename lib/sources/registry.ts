@@ -51,7 +51,7 @@ export function buildAdapters(): SourceAdapter[] {
   ];
 }
 
-export function describeAdapters(adapters: SourceAdapter[]): SourceStatus[] {
+export function describeAdapters(adapters: SourceAdapter[], mock = isMockMode()): SourceStatus[] {
   return adapters.map((adapter) => {
     if (!adapter.implemented) {
       return {
@@ -61,7 +61,7 @@ export function describeAdapters(adapters: SourceAdapter[]): SourceStatus[] {
         note: "No official API confirmed. Search link only.",
       };
     }
-    if (adapter.id === "ebay" && isMockMode()) {
+    if (adapter.id === "ebay" && mock) {
       return {
         id: adapter.id,
         label: adapter.label,
@@ -96,18 +96,19 @@ function credentialFailure(error: unknown): boolean {
  */
 export async function searchWatchlist(
   cards: SearchableCard[],
-  options?: { fetchImpl?: typeof fetch; signal?: AbortSignal; adapters?: SourceAdapter[] },
+  options?: { fetchImpl?: typeof fetch; signal?: AbortSignal; adapters?: SourceAdapter[]; forceMock?: boolean },
 ): Promise<SearchPayload> {
   const adapters = options?.adapters ?? buildAdapters();
   const enabled = adapters.filter((adapter) => adapter.isEnabled());
+  const mock = Boolean(options?.forceMock) || isMockMode();
   const pulledAt = new Date().toISOString();
   const payload: SearchPayload = {
     pulledAt,
     pulledAtEt: formatEt(pulledAt) ?? "",
-    example: isMockMode(),
+    example: mock,
     rateLimited: false,
     message: null,
-    sources: describeAdapters(adapters),
+    sources: describeAdapters(adapters, mock),
     cards: cards.map((card) => ({ id: card.id, listings: [], skipped: false, error: null })),
   };
 
@@ -117,7 +118,11 @@ export async function searchWatchlist(
     return payload;
   }
 
-  const ctx: SourceContext = { fetchImpl: options?.fetchImpl ?? fetch, signal: options?.signal };
+  const ctx: SourceContext = {
+    fetchImpl: options?.fetchImpl ?? fetch,
+    signal: options?.signal,
+    forceMock: options?.forceMock,
+  };
   let halt: "rate" | "source" | null = null;
   let haltMessage: string | null = null;
 

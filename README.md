@@ -18,11 +18,21 @@ The repo ships with two sample sets, **1952 Topps** (Pafko, Mays, Mantle, Robins
 
 `npm test` runs the matcher, pricing, adapter, rate-limit, and Grok-note checks. `npm run lint` runs ESLint.
 
-Use your own marketplace and Grok keys. Do not put a deployment on the public internet with keys that belong to you: anyone who can reach it can spend your API quota. Keys stay on the server. Never prefix one with `NEXT_PUBLIC_`. Do not commit `.env.local`.
+Use your own marketplace and Grok keys. Keys stay on the server. Never prefix one with `NEXT_PUBLIC_`. Do not commit `.env.local`.
+
+## Keeping your keys safe
+
+Live eBay and Grok run only when the TCP connection to this server comes from the same machine (`127.0.0.1` or `::1`) and the page was opened as localhost. `Host` and `X-Forwarded-For` are not enough to unlock the keys, because a caller can set those. Any other request gets the labeled example listings and the mock Grok note. The keys are not sent.
+
+`ACCESS_PASSWORD` is optional and empty by default. With it unset, remote browsers always stay on example data. Set it when you deliberately want a remote browser to use the keys. The page then shows a password prompt. A match sets an httpOnly cookie; you can also send the password in the `x-set-closer-password` header. The check compares a hash, so it does not stop at the first wrong character.
+
+`GROK_DAILY_LIMIT` defaults to 25 live notes per UTC day for the whole server process. The count is in memory: a restart clears it, and two processes do not share it. After the cap, Ask Grok returns the local comparison labeled **Daily Grok limit reached** and does not call xAI. The per-address rate limit still applies.
+
+Also set a monthly spending limit in the [xAI console](https://console.x.ai/). That is the backstop if this process is restarted or run more than once. Never commit `.env.local`.
 
 ## Grok price notes
 
-**Ask Grok** on a listing sends that listing and the other prices already on the card to Grok. The reply is one or two sentences on whether the total looks good, and why. The call is server-side only. It runs when you press the button, not on a timer. A note is remembered for that listing in the server process for about ten minutes. Notes use the same rate-limit helper as search, with their own counter. A slow or failed call gives a local comparison instead of an error page.
+**Ask Grok** on a listing sends that listing and the other prices already on the card to Grok. The reply is one or two sentences on whether the total looks good, and why. The call is server-side only. It runs when you press the button, not on a timer. A note is remembered for that listing in the server process for about ten minutes. Notes use the same rate-limit helper as search, with their own counter, and they stop for the UTC day once `GROK_DAILY_LIMIT` is reached (25 if unset). A slow or failed call gives a local comparison instead of an error page. A remote browser without the access password gets the mock note instead of a live call.
 
 1. Copy `.env.example` to `.env.local` if you have not already.
 2. Set `XAI_API_KEY`. Leave `USE_MOCK` unset (or `0`) if you want a live note.

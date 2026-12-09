@@ -86,7 +86,7 @@ export function createEbayAdapter(state: TokenState): SourceAdapter {
     },
     searchUrl: ebaySearchUrl,
     async search(card: WatchCard, ctx: SourceContext, set?: SetProfile) {
-      if (isMockMode()) return mockListingsFor(card, set);
+      if (ctx.forceMock || isMockMode()) return mockListingsFor(card, set);
 
       const token = await tokenFor(state, ctx);
       const url = new URL(SEARCH_URL);

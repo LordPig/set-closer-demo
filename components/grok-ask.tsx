@@ -16,6 +16,7 @@ type NoteResponse = {
   note?: string;
   mock?: boolean;
   fallback?: boolean;
+  limitReached?: boolean;
   message?: string;
 };
 
@@ -37,6 +38,7 @@ export function GrokAsk({ card, listing, others }: { card: NoteCard; listing: Li
   const [note, setNote] = useState<string | null>(null);
   const [mock, setMock] = useState(false);
   const [fallback, setFallback] = useState(false);
+  const [limitReached, setLimitReached] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   async function ask() {
@@ -62,6 +64,7 @@ export function GrokAsk({ card, listing, others }: { card: NoteCard; listing: Li
       setNote(data.note);
       setMock(data.mock === true);
       setFallback(data.fallback === true);
+      setLimitReached(data.limitReached === true);
     } catch {
       setError("Grok note did not load. The prices on the card are unchanged.");
     } finally {
@@ -74,10 +77,13 @@ export function GrokAsk({ card, listing, others }: { card: NoteCard; listing: Li
       {note ? (
         <div className="rounded-md border border-border bg-background px-3 py-2">
           <p className="text-xs tracking-[0.16em] text-muted uppercase">
-            {mock ? "Mock Grok note" : fallback ? "Grok unavailable" : "Grok"}
+            {limitReached ? "Daily Grok limit reached" : mock ? "Mock Grok note" : fallback ? "Grok unavailable" : "Grok"}
           </p>
           <p className="mt-1 text-sm">{note}</p>
           {mock ? <p className="mt-1 text-xs text-[var(--flag)]">Example only. Grok was not called.</p> : null}
+          {limitReached ? (
+            <p className="mt-1 text-xs text-[var(--flag)]">Grok was not called. This server already used its notes for today.</p>
+          ) : null}
         </div>
       ) : (
         <Button type="button" size="sm" variant="outline" disabled={loading} onClick={() => void ask()}>

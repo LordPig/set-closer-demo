@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { GrokAsk } from "@/components/grok-ask";
 import { Button } from "@/components/ui/button";
@@ -231,6 +231,55 @@ function CollectionForm({
   );
 }
 
+function AccessPrompt({ onUnlocked }: { onUnlocked: () => void }) {
+  const [password, setPassword] = useState("");
+  const [message, setMessage] = useState<string | null>(null);
+  const [pending, setPending] = useState(false);
+
+  async function submit(event: FormEvent) {
+    event.preventDefault();
+    setPending(true);
+    setMessage(null);
+    try {
+      const response = await fetch("/api/access", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ password }),
+      });
+      const data = (await response.json()) as { message?: string };
+      if (!response.ok) {
+        setMessage(data.message || "That password was not accepted.");
+        return;
+      }
+      setPassword("");
+      setMessage(null);
+      onUnlocked();
+    } catch {
+      setMessage("The password could not be checked.");
+    } finally {
+      setPending(false);
+    }
+  }
+
+  return (
+    <form className="mt-3 flex flex-wrap items-end gap-2" onSubmit={(event) => void submit(event)}>
+      <label className="grid gap-1 text-xs tracking-wide uppercase">
+        Access password
+        <Input
+          type="password"
+          value={password}
+          autoComplete="current-password"
+          onChange={(event) => setPassword(event.target.value)}
+        />
+      </label>
+      <Button type="submit" size="sm" variant="outline" disabled={pending || password.length === 0}>
+        {pending ? "Checking…" : "Unlock"}
+      </Button>
+      {message ? <p className="text-sm text-[var(--red)]">{message}</p> : null}
+    </form>
+  );
+}
+
 function SetBoard({
   collection,
   initialSources,
@@ -380,7 +429,18 @@ function SetBoard({
   return (
     <>
       {showToolbar && toolbar ? createPortal(toolbarNode, toolbar) : null}
-      {result?.example ? (
+      {result?.access === "locked" ? (
+        <div className="border-b border-[#e2c48a] bg-[var(--flag-bg)] px-4 py-3 text-sm text-[var(--flag)]">
+          <p>Example data. This browser is not on the machine that holds the keys, so eBay and Grok were not called.</p>
+          <AccessPrompt
+            onUnlocked={() => {
+              sessionStorage.removeItem(cooldownKey);
+              setCooldownUntil(0);
+              void run();
+            }}
+          />
+        </div>
+      ) : result?.example ? (
         <div className="border-b border-[#e2c48a] bg-[var(--flag-bg)] px-4 py-3 text-sm text-[var(--flag)]">
           Example data. USE_MOCK is on, so these listings are invented samples. No marketplace was called.
         </div>

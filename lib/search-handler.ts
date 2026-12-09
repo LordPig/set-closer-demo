@@ -1,7 +1,9 @@
 import { findCard } from "@/config/watchlist";
+import { decideAccess } from "@/lib/access";
 import { enforceSearchRateLimit } from "@/lib/rate-limit";
 import type { SearchableCard } from "@/lib/sources/registry";
 import { searchWatchlist } from "@/lib/sources/registry";
+import { isMockMode } from "@/lib/sources/types";
 import type { SetProfile, WatchCard } from "@/lib/types";
 
 const MAX_CARDS = 40;
@@ -110,7 +112,13 @@ function requestedCards(body: unknown): RequestedCard[] | null {
  * so marketplace keys are read at request time. Rate limiting happens here,
  * before any marketplace is called.
  */
-export async function handleSearchRequest(request: Request): Promise<SearchHttpResult> {
+const LOCKED_MESSAGE =
+  "This request is not from this machine, so these are example listings. No marketplace was called.";
+
+export async function handleSearchRequest(
+  request: Request,
+  options: { remoteAddress?: string | null } = {},
+): Promise<SearchHttpResult> {
   let body: unknown;
   try {
     body = await request.json();
@@ -152,8 +160,21 @@ export async function handleSearchRequest(request: Request): Promise<SearchHttpR
     };
   }
 
+  const remoteAddress = "remoteAddress" in options ? (options.remoteAddress ?? null) : undefined;
+  const access = decideAccess(request, remoteAddress);
+  if (access === "rejected") {
+    return { status: 401, body: { message: "That password was not accepted.", rateLimited: false } };
+  }
+
   try {
-    const payload = await searchWatchlist(cards, { signal: request.signal });
+    const payload = await searchWatchlist(cards, { signal: request.signal, forceMock: access === "denied" });
+    if (access === "denied") {
+      payload.access = "locked";
+      payload.example = true;
+      if (!isMockMode()) payload.message = LOCKED_MESSAGE;
+    } else {
+      payload.access = access === "local" ? "local" : "password";
+    }
     return { status: payload.rateLimited ? 429 : 200, body: payload };
   } catch {
     console.error("[set-closer] search failed");
