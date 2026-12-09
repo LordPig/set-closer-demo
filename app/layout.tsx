@@ -14,7 +14,7 @@ const serif = Fraunces({
 
 export const metadata: Metadata = {
   title: "Set Closer",
-  description: "Track the cards you still need from one or more sets and compare live marketplace listings.",
+  description: "Track the cards you still need from one or more sets, compare live marketplace listings, and ask Grok for a price note. Built with Grok.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

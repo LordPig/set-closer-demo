@@ -2,6 +2,8 @@
 
 Set Closer is a small Next.js app for the cards you still need from one or more sets. A Collections tab lists every set. Each set has its own tab. Opening a tab lists that set's cards, pulls marketplace listings, and links out to auction houses. It compares the cheapest live PSA copy. It does not store listings, and it does not scrape sites that have no official API.
 
+Set Closer is built with Grok. Each listing has an **Ask Grok** button that writes a sentence or two on whether that price looks good next to the other listings already on the card.
+
 The repo ships with two sample sets, **1952 Topps** (Pafko, Mays, Mantle, Robinson, Mathews) and **1955 Topps** (Koufax, Killebrew, Clemente, Aaron, Snider). On the Collections tab, use **Add a set**, **Edit**, **Add card**, and **Delete** to build the sets you are closing. Those changes stay in this browser. `config/watchlist.ts` is only the starting sample.
 
 ![Set Closer in mock mode. The Collections, 1952 Topps, and 1955 Topps tabs sit under the title, and the 1952 tab shows example listings.](docs/mock-mode.png)
@@ -14,11 +16,21 @@ The repo ships with two sample sets, **1952 Topps** (Pafko, Mays, Mantle, Robins
 4. `npm run dev`
 5. Open the localhost URL the dev server prints
 
-`npm test` runs the matcher, pricing, adapter, and rate-limit checks. `npm run lint` runs ESLint.
+`npm test` runs the matcher, pricing, adapter, rate-limit, and Grok-note checks. `npm run lint` runs ESLint.
 
-Use your own marketplace keys. Do not put a deployment on the public internet with keys that belong to you: anyone who can reach it can spend your API quota. Keys stay on the server. Never prefix one with `NEXT_PUBLIC_`. Do not commit `.env.local`.
+Use your own marketplace and Grok keys. Do not put a deployment on the public internet with keys that belong to you: anyone who can reach it can spend your API quota. Keys stay on the server. Never prefix one with `NEXT_PUBLIC_`. Do not commit `.env.local`.
 
-Set Closer was built with Grok.
+## Grok price notes
+
+**Ask Grok** on a listing sends that listing and the other prices already on the card to Grok. The reply is one or two sentences on whether the total looks good, and why. The call is server-side only. It runs when you press the button, not on a timer. A note is remembered for that listing in the server process for about ten minutes. Notes use the same rate-limit helper as search, with their own counter. A slow or failed call gives a local comparison instead of an error page.
+
+1. Copy `.env.example` to `.env.local` if you have not already.
+2. Set `XAI_API_KEY`. Leave `USE_MOCK` unset (or `0`) if you want a live note.
+3. `XAI_MODEL` is optional. It defaults to `grok-4.7`, the current chat model in the [xAI model docs](https://docs.x.ai/docs/models). Requests go to `POST https://api.x.ai/v1/chat/completions` ([introduction](https://docs.x.ai/docs/introduction), [API reference](https://api.x.ai/docs/)).
+
+With `USE_MOCK=1`, or with no `XAI_API_KEY`, the button still works. The note is a fixed comparison of the prices on the card, labeled **Mock Grok note**, and Grok is not called.
+
+![A mock Grok note under the sample Andy Pafko listing. The note is labeled as an example and Grok was not called.](docs/grok-note.png)
 
 ## Your sets
 

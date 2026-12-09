@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
+import { GrokAsk } from "@/components/grok-ask";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
@@ -72,7 +73,15 @@ function popText(pop: PopReport): string {
   return `${pop.total.toLocaleString("en-US")} graded · ${pop.psa5.toLocaleString("en-US")} PSA 5+ · ${pop.psa8.toLocaleString("en-US")} PSA 8+`;
 }
 
-function ListingRow({ listing }: { listing: LiveListing }) {
+function ListingRow({
+  listing,
+  card,
+  others,
+}: {
+  listing: LiveListing;
+  card: { id: string; player: string; number: number; year: number; brand: string };
+  others: LiveListing[];
+}) {
   const total = totalOf(listing);
   return (
     <li className="grid gap-2 border-t border-border py-3 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-baseline">
@@ -104,6 +113,9 @@ function ListingRow({ listing }: { listing: LiveListing }) {
         <span className="mt-0.5 block text-muted">{shippingText(listing)}</span>
         {total != null ? <span className="mt-0.5 block">Total {formatMoney(total, listing.currency)}</span> : null}
       </p>
+      <div className="sm:col-span-2">
+        <GrokAsk card={card} listing={listing} others={others} />
+      </div>
     </li>
   );
 }
@@ -453,6 +465,14 @@ function SetBoard({
               Number.isFinite(minGrade) ? minGrade : card.minGrade,
               Number.isFinite(maxPrice) ? maxPrice : null,
             );
+            const noteCard = {
+              id: card.id,
+              player: card.player,
+              number: card.number,
+              year: profile.year,
+              brand: profile.brand,
+            };
+            const shown = [...matches, ...flagged];
 
             return (
               <article key={card.id} className="rounded-md border border-border bg-card">
@@ -562,7 +582,12 @@ function SetBoard({
                     <>
                       <ul>
                         {matches.map((listing, index) => (
-                          <ListingRow key={`${listing.title}-${index}`} listing={listing} />
+                          <ListingRow
+                            key={`${listing.title}-${index}`}
+                            listing={listing}
+                            card={noteCard}
+                            others={shown.filter((item) => item !== listing)}
+                          />
                         ))}
                       </ul>
                       <p className="pt-3 text-sm font-medium text-primary">{summary}</p>
@@ -573,7 +598,12 @@ function SetBoard({
                       <h3 className="text-xs tracking-[0.16em] text-[var(--flag)] uppercase">Flagged qualifiers, not counted</h3>
                       <ul>
                         {flagged.map((listing, index) => (
-                          <ListingRow key={`${listing.title}-${index}`} listing={listing} />
+                          <ListingRow
+                            key={`${listing.title}-${index}`}
+                            listing={listing}
+                            card={noteCard}
+                            others={shown.filter((item) => item !== listing)}
+                          />
                         ))}
                       </ul>
                     </div>
@@ -668,6 +698,7 @@ export function Tracker({
           <div>
             <p className="text-xs tracking-[0.22em] text-[#e7c7a1] uppercase">{current ? current.name : "Your sets"}</p>
             <h1 className="mt-2 font-serif text-4xl leading-none sm:text-5xl">Set Closer</h1>
+            <p className="mt-2 text-sm tracking-wide text-[#e7c7a1]">Built with Grok</p>
             <p className="mt-3 max-w-xl text-[#f6efe2]/85">
               {current
                 ? current.tagline
